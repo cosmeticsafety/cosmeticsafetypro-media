@@ -149,3 +149,39 @@ Do NOT reuse for new posts/reels: counterfeit cosmetics, green claims, TPP ban, 
 25 Nov run: 26 Nov fully pre-scheduled (gift sets & advent calendars labelling post 18:00 + pin 18:05; 3 red flags in a CPSR reel 20:00 IG+FB+LI+TikTok + Short 20:00 + pin 20:10) — nothing new built.
 26 Nov run: 27 Nov fully pre-scheduled (EU Safety Gate 2025 / recalls post 18:00 + pin 18:05; it CMR substances Art. 15 reel 16:00 IG+FB+LI+TikTok + Short 16:00 + pin 16:10) — nothing new built; no English reel on 27 Nov per one-reel rule.
 28 Nov run: 29 Nov fully pre-scheduled (importer duties / Responsible Person post 18:00 + pin 18:05; samples/testers ingredient list reel 20:00 IG+FB+LI+TikTok + Short 20:00 + pin 20:10) — nothing new built. Note: content pre-built on 12 Nov runs out after 30 Nov; from the 30 Nov run (for 1 Dec) a full build is needed.
+
+## DECEMBER 2026 PLAN (owner approved 29 Nov 2026) — nightly run builds TOMORROW from this table
+Rules: ONE image post 18:00 (+ Pinterest 18:05) + ONE reel per day. On 🌍 days the language reel (IG+FB+LI+TikTok + Short + Pinterest +10 min) is the ONLY reel — no English reel. English reels 20:00 (+ Short + Pinterest 20:10). ⚡ = regulatory update reel ("⚡ Regulatory update" kicker). 💬 = lead reel (free check offer). * = verify carefully with official sources; if it does not hold up, swap for an unused evergreen topic and log the swap. ⚡ news slots: ONLY genuinely new verified news not used before; otherwise an evergreen tip. Omnibus VI (12 Dec) only if published in the OJ by then (Council adopted ~19 Nov 2026), else move it to a later news slot. Hexyl salicylate / Omnibus IX / UK SI 2026/109 facts so far from expert blogs (Phoenix Cosmetic Safety, Belab) — verify against EUR-Lex / legislation.gov.uk / CTPA before building.
+Day | Image post | Reel
+1 Tue | Instagram/TikTok captions count as cosmetic claims (Reg 655/2013) | Selling attar/oud oils in UK/EU? They're cosmetics (CPSR, IFRA, allergens)
+2 Wed | Keep your PIF 10 years after the last batch (Art 11) | ⚡ Hexyl salicylate limits for perfumes (EU 2026/78; GB from 15 Aug 2026)
+3 Thu | Hair & body mists: same rules as perfume | 🌍 ro (EET 15:00): label language rules
+4 Fri | Distributor vs importer duties | Shipping perfume abroad: dangerous goods*
+5 Sat | Packaging & your CPSR: material compatibility | ⚡ CLP labelling deadline moved 2028 → 2030 (candles, diffusers, fragrance oils; via Omnibus VI)
+6 Sun | Beard oils & men's grooming are cosmetics | 💬 Free label check
+7 Mon | Country of origin on imported products (Art 19(1)(i)) | 🌍 nl (CET 16:00): cosmetic or medicine? (CTPA borderline guide)
+8 Tue | Perfume label: bottle vs box | Rebranding/relabelling makes you the Responsible Person (Art 4(6))
+9 Wed | When to update your CPNP/SCPN notification | ⚡ Omnibus IX draft: 16 new Annex II bans, CBD 0.19%, BHA 0.07% (draft, not law)
+10 Thu | Microbiological limits in the safety assessment* | 🌍 pt (CET 16:00): shades & variants — separate paperwork?
+11 Fri | Myth: "my supplier's IFRA certificate is enough" | White-label products: who owns the PIF?
+12 Sat | Trading Standards visit: what to show | ⚡ Omnibus VI final: new CMR grace periods (if in OJ)
+13 Sun | Essential oils: cosmetic or CLP product? | 💬 Free PIF/CPSR gap check
+14 Mon | Selling in Switzerland or Norway* | 🌍 sv (CET 16:00): influencer collab products — who is responsible?
+15 Tue | Toothpaste/mouthwash fluoride limits & warnings* | Made in Pakistan/India, selling in UK: 4 steps
+16 Wed | Batch numbers & traceability | ⚡ UK SI 2026/109: silver nano + further CMR bans from 23 Mar 2027*
+17 Thu | SCCS opinions: what they mean for your formula | 🌍 cs (CET 16:00): salon/professional-use products, same rules
+18 Fri | Launching in January? Compliance timeline starts now (lead) | Organic/COSMOS certificates are not legal compliance
+19 Sat | Nominal content & the ℮ mark | ⚡ news slot
+20 Sun | Mini/travel perfumes 5 ml: where label info goes (Art 19(4)) | 💬 "Send us your perfume label" free check
+21 Mon | Vegan & cruelty-free claims: what you can say* | 🌍 da (CET 16:00): made-to-order custom blends need assessment
+22 Tue | Soap, body butter, bath bombs: which are cosmetics? | EDP/EDT/parfum aren't legal categories; CPSR needs the real %*
+23 Wed | How to choose a Responsible Person: 5 questions | ⚡ news slot
+24 Thu | Old stock after a rule change: sell-through explained | Before/after photos & filters in ads (ASA)*
+25 Fri | Season's greetings + free check in January (light) | 12 quick cosmetic rules in 40 seconds
+26 Sat | Deodorant vs antiperspirant: both cosmetics | Black henna/mehndi: PPD on skin not allowed*
+27 Sun | Nail products are cosmetics: what that means | Your top 2026 questions answered (needs real questions from owner; else evergreen tip)
+28 Mon | Hand sanitiser is a biocide, not a cosmetic | 3 common perfume compliance mistakes
+29 Tue | 2027 deadlines calendar (save this) | ⚡ news slot
+30 Wed | 2026 recap: 5 rule changes brands missed | Your 2027 compliance resolution: 3 things
+31 Thu | Happy New Year + book your 2027 check | ⚡ news slot or reserve tip
+New languages sv, cs, da need their CTA entries checked/added in tools/lang_reels.py and their own (non-checklist) output filenames. TikTok stays ≤3/24 h (1 reel/day).
