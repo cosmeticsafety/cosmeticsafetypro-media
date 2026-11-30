@@ -186,3 +186,8 @@ Day | Image post | Reel
 30 Wed | 2026 recap: 5 rule changes brands missed | Your 2027 compliance resolution: 3 things
 31 Thu | Happy New Year + book your 2027 check | ⚡ news slot or reserve tip
 New languages sv, cs, da need their CTA entries checked/added in tools/lang_reels.py and their own (non-checklist) output filenames. TikTok stays ≤3/24 h (1 reel/day).
+
+## December 2026 runs
+1 Dec post (18:00 IG+FB+LI) + Pinterest 18:05 (Cosmetic Labelling Tips): social captions = cosmetic claims (Reg 655/2013 Art 1 "irrespective of the medium or type of marketing tool"; texts, names, trademarks, pictures, signs — legislation.gov.uk) — ice blue + deep coral (#EAF2FB/#D9472F).
+1 Dec reel (English, 20:00 IG+FB+LI+TikTok + YT Short 20:00 + Pinterest 20:10 Perfume & Fragrance Compliance): attar/oud oils are cosmetics — CPSR, IFRA certificate, allergens >0.001% leave-on, RP + SCPN/CPNP (OPSS GB guidance on Reg 1223/2009) — oud brown + saffron gold (#1F1410/#F5C04A), 13.6 s, music -16 dB. Built 30 Nov ~21:40 PKT, media commit 63d38bc.
+30 Nov run: WebFetch of cosmeticsafetypro.com/blogs/ not permitted (permission timed out); December plan topics used.
