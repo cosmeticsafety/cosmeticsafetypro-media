@@ -89,6 +89,7 @@ THEMES = {
  "2026-11-28": ("#F3F7E8", "#FFFFFF", "#1E2A12", "#BE123C"),  # pale pistachio + raspberry (update: Reg 2026/909)
  "2026-11-29": ("#FBEFE4", "#FFFFFF", "#2A1A10", "#0B7285"),  # sand peach + lagoon (post: importer)
  "2026-11-30": ("#EEF6EF", "#FFFFFF", "#12291A", "#A21CAF"),  # soft mint + fuchsia (post: 2027 checklist)
+ "2026-12-01": ("#EAF2FB", "#FFFFFF", "#14213D", "#D9472F"),  # ice blue + deep coral (post: social captions = claims)
 }
 
 # Reels get their OWN palette per day, different from that day's post (rule from 21 Oct 2026)
@@ -111,6 +112,7 @@ REEL_THEMES = {
  "2026-11-26": ("#1E1B4B", "#2B2766", "#F2F1FF", "#FCA5A5"),  # navy-violet + salmon (CPSR red flags)
  "2026-11-28": ("#0C1B2A", "#14293F", "#F1F6FB", "#FDBA74"),  # deep marine + apricot (exposure)
  "2026-11-29": ("#1E293B", "#2A3A52", "#F4F7FB", "#FCD34D"),  # blue-grey + yellow (samples/testers)
+ "2026-12-01": ("#1F1410", "#33221A", "#FBF3EA", "#F5C04A"),  # oud brown + saffron gold (attar/oud oils)
 }
 
 def theme_css(name, reel=False):

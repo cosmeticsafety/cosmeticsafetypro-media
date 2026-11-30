@@ -71,6 +71,9 @@ NEWS = [
  ("2026-11-29-samples-testers", "Samples & testers", "Handing out <em>samples and testers</em>? Check the label first",
   "The rule", ["Samples and testers need an ingredient list", "Professional and hotel products too",
    "Free samples: no nominal content needed"], "UK Business Companion; Regulation (EC) 1223/2009, Art. 19"),
+ ("2026-12-01-attar-oud-oils", "Perfume oils · UK &amp; EU", "Selling <em>attar or oud oil</em> in the UK or EU? Is it a cosmetic?",
+  "Worn on skin = cosmetic. You need", ["A safety report (CPSR) before you sell", "IFRA certificate for your assessor",
+   "Allergens on the label above 0.001%", "A Responsible Person + SCPN / CPNP"], "Regulation (EC) 1223/2009, Arts 2, 10, 13, 19; UK Cosmetics Regulation"),
 ]
 
 JS = r"""
