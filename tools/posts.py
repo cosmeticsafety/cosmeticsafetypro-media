@@ -8,12 +8,12 @@ OUT = os.path.join(os.path.dirname(__file__), "..", "posts")
 os.makedirs(OUT, exist_ok=True)
 
 POSTS = [
- ("2026-12-01-social-captions-claims", "Claims · UK &amp; EU", "Your Instagram and TikTok captions are <em>cosmetic claims</em>",
-  ["Claim rules apply whatever the medium: posts, reels, stories, ads",
-   "Words, names, pictures and signs all count as claims",
-   "Every claim needs adequate, verifiable proof in your PIF",
-   "“Treats acne” or “cures eczema” makes it a medicine claim",
-   "Influencer posts you pay for are your advertising too"]),
+ ("2026-12-02-pif-10-years", "PIF · UK &amp; EU", "Stopped selling a product? Keep its <em>PIF</em> for 10 more years",
+  ["Keep it 10 years after the LAST batch was placed on the market",
+   "Held by the Responsible Person at the address on your label",
+   "Paper or electronic, but readily accessible to authorities",
+   "In a language the authorities can easily understand",
+   "Discontinued product? The 10-year clock keeps running"]),
 ]
 
 def page_html(body, w, h, name):

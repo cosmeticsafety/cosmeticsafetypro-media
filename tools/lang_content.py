@@ -525,4 +525,22 @@ TOPICS = {
      ("Zajmiemy się wszystkim. Wyślij nam swoją formułę do bezpłatnej analizy przez WhatsApp", WA),
      ("albo odwiedź naszą stronę.", SITE)]),
   ]},
+ "en-hexyl": {
+  "base": "en", "out": "../2026-12-02-hexyl-salicylate-voiced",
+  "name": "English", "flag": "⚡", "tts": ("piper", "en_GB-jenny_dioco-medium", 0.95),
+  "scenes": [
+   ("⚡ Regulatory update · EU &amp; UK", "Selling perfume? <em>Hexyl salicylate</em> now has a legal limit", True, [
+     ("Selling perfume in the UK or EU? Hexyl salicylate, a common fragrance ingredient, now has a legal limit.", None)]),
+   ("The new limits", "How much is <em>allowed</em>?", False, [
+     ("Alcohol-based perfumes can contain at most two percent.", "Perfumes: max 2%"),
+     ("Most leave-on products are capped at zero point three percent, rinse-off at zero point five.", "Leave-on 0.3% · rinse-off 0.5%"),
+     ("Products for children under three have much lower limits.", "Lower limits for under-3s")]),
+   ("Key dates", "When it <em>applies</em>", False, [
+     ("In the EU, the limits have applied since the first of May, twenty twenty-six.", "EU: since 1 May 2026"),
+     ("In Great Britain, new products must comply since the fifteenth of August,", "GB: new products since 15 Aug 2026"),
+     ("and older stock can only be sold until the fourteenth of February, twenty twenty-seven.", "GB older stock: until 14 Feb 2027")]),
+   ("Cosmetic Safety Pro", "<em>Free</em> check of your perfume formula", True, [
+     ("Not sure your perfume is within the limit? Send us your formula on WhatsApp for a free check,", WA),
+     ("or visit our website.", SITE)]),
+  ]},
 }
