@@ -54,6 +54,7 @@ PALETTES = {
  "it-cmr": (_v("#1C1033", "#2B1A4B", "#F6F1FF", "#F9A8D4"), _v("#FDF2F8", "#FFFFFF", "#1C1033", "#BE185D")),  # night violet + pink
  "pl-poison": (_v("#0B2A2B", "#133C3E", "#F0FAF9", "#F87171"), _v("#FEF2F2", "#FFFFFF", "#0B2A2B", "#B91C1C")),  # dark spruce + coral red
  "en-hexyl": (_v("#062A35", "#0B3A48", "#EFFAFC", "#FDE047"), _v("#FEFCE8", "#FFFFFF", "#062A35", "#A16207")),  # midnight teal + lemon (2 Dec English update reel)
+ "ro-labels": (_v("#262A10", "#353A18", "#FAFBF2", "#FF6B6B"), _v("#FFF1F0", "#FFFFFF", "#262A10", "#C81E1E")),  # graphite olive + coral red (3 Dec ro label language reel)
  "cs": (_v("#12203F", "#1C2E57", "#F5F7FB", "#FF5C5C"), _v("#F6F7FB", "#FFFFFF", "#12203F", "#D7141A")),  # ink navy + Czech red
 }
 
@@ -95,6 +96,7 @@ CTA = {
  "pl": ("Zanim pójdziesz", "<em>Zapisz</em> tę listę", ["Zapisz ją na czas premiery", "Obserwuj nas: zasady UE i UK", "Bezpłatna weryfikacja: WhatsApp +44 7868 737497"]),
  "et": ("Enne lahkumist", "<em>Salvestage</em> see nimekiri", ["Salvestage see turuletuleku jaoks", "Jälgige meid ELi ja UK reeglite jaoks", "Tasuta kontroll: WhatsApp +44 7868 737497"]),
  "no": ("Før du går", "<em>Lagre</em> denne listen", ["Lagre den til lanseringen", "Følg oss for EU- og UK-regler", "Gratis sjekk: WhatsApp +44 7868 737497"]),
+ "ro": ("Înainte să plecați", "<em>Salvați</em> această listă", ["Salvați-o pentru lansare", "Urmăriți-ne pentru regulile UE și UK", "Verificare gratuită: WhatsApp +44 7868 737497"]),
  "hr": ("Prije nego odete", "<em>Spremite</em> ovaj popis", ["Spremite ga za lansiranje", "Pratite nas za pravila EU i UK", "Besplatna provjera: WhatsApp +44 7868 737497"]),
 }
 

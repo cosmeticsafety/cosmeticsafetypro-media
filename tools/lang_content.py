@@ -543,4 +543,24 @@ TOPICS = {
      ("Not sure your perfume is within the limit? Send us your formula on WhatsApp for a free check,", WA),
      ("or visit our website.", SITE)]),
   ]},
+ "ro-labels": {
+  "base": "ro", "out": "ro-label-language-rules",
+  "name": "Romanian", "flag": "RO", "tts": ("piper", "ro_RO-mihai-medium", 0.84),
+  "scenes": [
+   ("Etichetare UE", "Eticheta e în <em>limba română</em>?", True, [
+     ("Vindeți cosmetice în România? Este eticheta dumneavoastră în limba română?", None)]),
+   ("Articolul 19 alineatul 5", "Cine decide <em>limba</em>?", False, [
+     ("Regulamentul european al cosmeticelor lasă fiecare stat membru să decidă limba pentru câteva informații de pe etichetă:", None),
+     ("conținutul nominal,", "Conținutul nominal"),
+     ("data de valabilitate sau perioada după deschidere,", "Data de valabilitate / PAO"),
+     ("precauțiile de utilizare", "Precauții de utilizare"),
+     ("și funcția produsului.", "Funcția produsului")]),
+   ("În România", "Ce trebuie să <em>știți</em>", False, [
+     ("În România, aceste informații trebuie să fie în limba română.", "Informații în limba română"),
+     ("Lista ingredientelor rămâne cu denumirile INCI, fără traducere.", "Ingrediente INCI: fără traducere"),
+     ("Vindeți în mai multe țări? Verificați limba cerută pe fiecare piață.", "O limbă pentru fiecare piață")]),
+   ("Cosmetic Safety Pro", "Verificare <em>gratuită</em> a etichetei", True, [
+     ("Ne ocupăm noi de tot. Trimiteți-ne eticheta pentru o verificare gratuită pe WhatsApp", WA),
+     ("sau vizitați site-ul nostru.", SITE)]),
+  ]},
 }

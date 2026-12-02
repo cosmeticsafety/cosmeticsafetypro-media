@@ -8,12 +8,12 @@ OUT = os.path.join(os.path.dirname(__file__), "..", "posts")
 os.makedirs(OUT, exist_ok=True)
 
 POSTS = [
- ("2026-12-02-pif-10-years", "PIF · UK &amp; EU", "Stopped selling a product? Keep its <em>PIF</em> for 10 more years",
-  ["Keep it 10 years after the LAST batch was placed on the market",
-   "Held by the Responsible Person at the address on your label",
-   "Paper or electronic, but readily accessible to authorities",
-   "In a language the authorities can easily understand",
-   "Discontinued product? The 10-year clock keeps running"]),
+ ("2026-12-03-hair-body-mists", "Mists · UK &amp; EU", "Selling a <em>body or hair mist</em>? Same rules as perfume",
+  ["A body or hair mist is a cosmetic product, just like perfume",
+   "CPSR + Responsible Person + CPNP / SCPN before you sell",
+   "IFRA certificate for the right product category (skin vs hair)",
+   "EU: 80+ fragrance allergens on the label above 0.001% (leave-on)",
+   "Aerosol spray? Extra aerosol rules and warnings apply"]),
 ]
 
 def page_html(body, w, h, name):
