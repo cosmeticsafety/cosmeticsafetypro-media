@@ -55,6 +55,7 @@ PALETTES = {
  "pl-poison": (_v("#0B2A2B", "#133C3E", "#F0FAF9", "#F87171"), _v("#FEF2F2", "#FFFFFF", "#0B2A2B", "#B91C1C")),  # dark spruce + coral red
  "en-hexyl": (_v("#062A35", "#0B3A48", "#EFFAFC", "#FDE047"), _v("#FEFCE8", "#FFFFFF", "#062A35", "#A16207")),  # midnight teal + lemon (2 Dec English update reel)
  "ro-labels": (_v("#262A10", "#353A18", "#FAFBF2", "#FF6B6B"), _v("#FFF1F0", "#FFFFFF", "#262A10", "#C81E1E")),  # graphite olive + coral red (3 Dec ro label language reel)
+ "en-shipping": (_v("#2A0E0A", "#3D1812", "#FFF5F0", "#FBBF24"), _v("#FFFBEB", "#FFFFFF", "#2A0E0A", "#B45309")),  # oxblood + amber (4 Dec English reel: shipping perfume = dangerous goods)
  "cs": (_v("#12203F", "#1C2E57", "#F5F7FB", "#FF5C5C"), _v("#F6F7FB", "#FFFFFF", "#12203F", "#D7141A")),  # ink navy + Czech red
 }
 

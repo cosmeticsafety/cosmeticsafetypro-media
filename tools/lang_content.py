@@ -543,6 +543,24 @@ TOPICS = {
      ("Not sure your perfume is within the limit? Send us your formula on WhatsApp for a free check,", WA),
      ("or visit our website.", SITE)]),
   ]},
+ "en-shipping": {
+  "base": "en", "out": "../2026-12-04-shipping-perfume-dangerous-goods-voiced",
+  "name": "English", "flag": "EN", "tts": ("piper", "en_GB-jenny_dioco-medium", 0.95),
+  "scenes": [
+   ("Perfume shipping · UK &amp; EU", "Shipping <em>perfume</em> abroad? It's dangerous goods", True, [
+     ("Shipping perfume abroad? To couriers and airlines, your perfume counts as dangerous goods.", None)]),
+   ("Why", "Perfume is a <em>flammable liquid</em>", False, [
+     ("Alcohol-based perfume is classed as U N twelve sixty-six, perfumery products.", "UN1266 · Perfumery products"),
+     ("That makes it a class three flammable liquid.", "Class 3 flammable liquid"),
+     ("Check the flash point and transport section of your safety data sheet.", "Check your SDS: flash point")]),
+   ("Before you ship", "What you <em>need</em>", False, [
+     ("International post does not accept flammable liquids like perfume.", "No perfume in international post"),
+     ("Use a courier with a dangerous goods service, and get their approval first.", "Courier with a DG service"),
+     ("Packages need the right marks, labels and quantity limits, especially by air.", "Marks, labels &amp; quantity limits")]),
+   ("Cosmetic Safety Pro", "<em>Free</em> check before you launch", True, [
+     ("Selling perfume in the UK or EU? Message us on WhatsApp for a free compliance check,", WA),
+     ("or visit our website.", SITE)]),
+  ]},
  "ro-labels": {
   "base": "ro", "out": "ro-label-language-rules",
   "name": "Romanian", "flag": "RO", "tts": ("piper", "ro_RO-mihai-medium", 0.84),

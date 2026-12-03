@@ -92,6 +92,7 @@ THEMES = {
  "2026-12-01": ("#EAF2FB", "#FFFFFF", "#14213D", "#D9472F"),  # ice blue + deep coral (post: social captions = claims)
  "2026-12-02": ("#F7F1E3", "#FFFFFF", "#17322D", "#0D9488"),  # light sand + teal green (post: keep PIF 10 years)
  "2026-12-03": ("#E6F6F7", "#FFFFFF", "#141A3A", "#3730A3"),  # pale aqua + indigo (post: hair & body mists)
+ "2026-12-04": ("#F1EEF8", "#FFFFFF", "#22183A", "#047857"),  # ice lilac + emerald (post: distributor duties)
 }
 
 # Reels get their OWN palette per day, different from that day's post (rule from 21 Oct 2026)
