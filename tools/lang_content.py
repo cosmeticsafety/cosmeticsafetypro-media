@@ -581,4 +581,22 @@ TOPICS = {
      ("Ne ocupăm noi de tot. Trimiteți-ne eticheta pentru o verificare gratuită pe WhatsApp", WA),
      ("sau vizitați site-ul nostru.", SITE)]),
   ]},
+ "en-clp": {
+  "base": "en", "out": "../2026-12-05-clp-label-deadline-2030-voiced",
+  "name": "English", "flag": "⚡", "tts": ("piper", "en_GB-jenny_dioco-medium", 0.78),
+  "scenes": [
+   ("⚡ Regulatory update · EU", "Selling <em>candles or diffusers</em>? Your CLP label deadline moved", True, [
+     ("Selling candles, reed diffusers or fragrance oils in the EU? Your new C L P label deadline just moved.", None)]),
+   ("What changed", "New label format rules: <em>2030</em>", False, [
+     ("The twenty twenty-four C L P revision brings new label format rules, like minimum font sizes.", "Reg (EU) 2024/2865: new label format"),
+     ("A first delay pushed them to January twenty twenty-eight.", "First delay: 1 Jan 2028"),
+     ("Omnibus six, adopted by the Council on nineteen November, moves them to the first of January twenty thirty.", "Omnibus VI: 1 Jan 2030")]),
+   ("What it means", "What to <em>do</em> now", False, [
+     ("Your current C L P label rules still apply today: pictograms, hazard statements and supplier details.", "Today's CLP label still applies"),
+     ("The new law is not yet in the Official Journal, so watch for the final text.", "Watch for the Official Journal"),
+     ("Selling in Great Britain? G B C L P is separate and is not changed by this.", "GB CLP is separate")]),
+   ("Cosmetic Safety Pro", "<em>Free</em> label check", True, [
+     ("Selling candles, diffusers or perfume? Message us on WhatsApp for a free label check,", WA),
+     ("or visit our website.", SITE)]),
+  ]},
 }

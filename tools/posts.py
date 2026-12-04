@@ -8,12 +8,12 @@ OUT = os.path.join(os.path.dirname(__file__), "..", "posts")
 os.makedirs(OUT, exist_ok=True)
 
 POSTS = [
- ("2026-12-04-distributor-duties", "Distributors · UK &amp; EU", "Stocking other brands? Your <em>checks</em> as a distributor",
-  ["Label shows the Responsible Person, batch number and ingredient list",
-   "Label info is in the language required where you sell",
-   "Never sell past the date of minimum durability; store it properly",
-   "Suspect a problem? Stop selling and inform the RP (and authorities if risky)",
-   "Importing from outside the UK/EU? You are the Responsible Person by default"]),
+ ("2026-12-05-packaging-cpsr", "CPSR · Packaging", "Changed your <em>bottle or jar</em>? Your CPSR needs to know",
+  ["The CPSR must cover your packaging material: its purity and stability",
+   "Stability tests should use the final packaging you sell in",
+   "Check if anything can migrate from the packaging into the product",
+   "Pumps, droppers and airless packs change contamination risk and PAO",
+   "New packaging material? Update the safety report and your PIF"]),
 ]
 
 def page_html(body, w, h, name):
