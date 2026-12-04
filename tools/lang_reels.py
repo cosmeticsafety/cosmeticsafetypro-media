@@ -184,7 +184,7 @@ def build(lang):
         pg.set_content(page(lang, scenes, tl)); pg.wait_for_timeout(300)
         ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "image2pipe", "-framerate", str(FPS), "-i", "-", "-i", wav,
             "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "20", "-r", str(FPS), "-af", "loudnorm=I=-14:TP=-1.5",
-            "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
+            "-ar", "48000", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
         for f in range(int(total * FPS)):
             pg.evaluate(f"render({f / FPS})"); ff.stdin.write(pg.screenshot(type="jpeg", quality=90))
         ff.stdin.close(); ff.wait()
