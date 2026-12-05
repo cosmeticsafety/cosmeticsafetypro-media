@@ -57,6 +57,7 @@ PALETTES = {
  "ro-labels": (_v("#262A10", "#353A18", "#FAFBF2", "#FF6B6B"), _v("#FFF1F0", "#FFFFFF", "#262A10", "#C81E1E")),  # graphite olive + coral red (3 Dec ro label language reel)
  "en-shipping": (_v("#2A0E0A", "#3D1812", "#FFF5F0", "#FBBF24"), _v("#FFFBEB", "#FFFFFF", "#2A0E0A", "#B45309")),  # oxblood + amber (4 Dec English reel: shipping perfume = dangerous goods)
  "en-clp": (_v("#151515", "#232323", "#F7F7F7", "#F97316"), _v("#FFF7ED", "#FFFFFF", "#151515", "#C2410C")),  # carbon + hazard orange (5 Dec English update reel: CLP label deadline 2030)
+ "en-labelcheck": (_v("#0B1D51", "#142A6B", "#F4F6FF", "#FDBA8C"), _v("#FFF5EE", "#FFFFFF", "#0B1D51", "#C2410C")),  # dark cobalt + peach (6 Dec English lead reel: free label check)
  "cs": (_v("#12203F", "#1C2E57", "#F5F7FB", "#FF5C5C"), _v("#F6F7FB", "#FFFFFF", "#12203F", "#D7141A")),  # ink navy + Czech red
 }
 

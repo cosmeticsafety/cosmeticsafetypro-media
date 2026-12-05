@@ -599,4 +599,25 @@ TOPICS = {
      ("Selling candles, diffusers or perfume? Message us on WhatsApp for a free label check,", WA),
      ("or visit our website.", SITE)]),
   ]},
+ "en-labelcheck": {
+  "base": "en", "out": "../2026-12-06-free-label-check-voiced",
+  "name": "English", "flag": "EN", "tts": ("piper", "en_GB-jenny_dioco-medium", 0.9),
+  "scenes": [
+   ("💬 Free label check · UK &amp; EU", "Is your cosmetic label <em>legal</em>? Check these 8 things", True, [
+     ("Is your cosmetic label legal in the UK and EU? Check these eight things before you launch.", None)]),
+   ("On every label", "The <em>must-haves</em>", False, [
+     ("The name and address of your Responsible Person.", "Responsible Person name &amp; address"),
+     ("The nominal content, by weight or volume.", "Nominal content (g or ml)"),
+     ("A best-before date, or the period after opening symbol.", "Best-before date or PAO"),
+     ("And any precautions for use.", "Precautions for use")]),
+   ("Also needed", "Don't <em>forget</em>", False, [
+     ("A batch number, so the product can be traced.", "Batch number"),
+     ("The product's function, unless it's clear from how it looks.", "Function, if not obvious"),
+     ("The full ingredient list, using INCI names.", "Ingredient list (INCI)"),
+     ("And the country of origin for imported products.", "Country of origin (imports)")]),
+   ("Cosmetic Safety Pro", "<em>Free</em> label check", True, [
+     ("Not sure your label passes? Send us a photo on WhatsApp for a free label check,", WA),
+     ("or visit our website.", SITE)]),
+  ]},
+
 }
