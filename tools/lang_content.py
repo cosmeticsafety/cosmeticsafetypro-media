@@ -430,6 +430,26 @@ LANGS = {
 
 # Topic reels (own script, not the checklist). Key = "<code>-<slug>"; "base" = language code (CTA/flag).
 TOPICS = {
+ "nl-borderline": {
+  "base": "nl", "out": "nl-cosmetic-or-medicine",
+  "name": "Dutch", "flag": "NL", "tts": ("piper", "nl_BE-nathalie-medium", 0.9),
+  "scenes": [
+   ("Cosmetica of geneesmiddel?", "Belooft uw crème <em>acne te genezen</em>?", True, [
+     ("Belooft uw crème acne of eczeem te genezen? Dan verkoopt u misschien geen cosmetica, maar een geneesmiddel.", None)]),
+   ("Hoe wordt het beoordeeld?", "Vier <em>vragen</em>", False, [
+     ("Toezichthouders kijken naar het hele product:", None),
+     ("de functie: verzorgt het, of behandelt het?", "Functie: verzorgen of behandelen?"),
+     ("de presentatie en de claims, op het etiket, de website en sociale media,", "Presentatie &amp; claims"),
+     ("de samenstelling,", "Samenstelling"),
+     ("en waar het wordt aangebracht.", "Plaats van aanbrengen")]),
+   ("Grensgevallen", "Let op deze <em>claims</em>", False, [
+     ("Belooft u dat het een ziekte behandelt, geneest of voorkomt? Dan geldt het als geneesmiddel.", "“Geneest acne of eczeem” = geneesmiddel"),
+     ("Een handgel die bacteriën doodt, valt onder de biocidenverordening.", "“Doodt bacteriën” = biocide"),
+     ("En bij twijfel gaat de geneesmiddelenwetgeving voor.", "Bij twijfel: geneesmiddelenwet")]),
+   ("Cosmetic Safety Pro", "<em>Gratis</em> claimcheck", True, [
+     ("Twijfelt u over uw claims? Stuur ons uw etiket voor een gratis check via WhatsApp,", WA),
+     ("of bezoek onze website.", SITE)]),
+  ]},
  "de-perfume": {
   "base": "de", "out": "de-perfume-safety-assessment",
   "name": "German", "flag": "DE", "tts": ("piper", "de_DE-thorsten-medium", 0.9),

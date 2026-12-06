@@ -8,12 +8,12 @@ OUT = os.path.join(os.path.dirname(__file__), "..", "posts")
 os.makedirs(OUT, exist_ok=True)
 
 POSTS = [
- ("2026-12-06-beard-oils-mens-grooming", "Men's grooming · UK &amp; EU", "Beard oil, balm, aftershave? <em>They're cosmetics</em>",
-  ["Put on skin or hair to clean, perfume, protect or condition? It's a cosmetic",
-   "Beard oils, beard balms, aftershave and shaving foam all count",
-   "Each product needs a safety report (CPSR) and a Responsible Person",
-   "Notify before you sell: SCPN in Great Britain, CPNP in the EU",
-   "Fragrance inside? Check IFRA limits and label the allergens"]),
+ ("2026-12-07-country-of-origin-imported-cosmetics", "Importing cosmetics · UK &amp; EU", "Made abroad? Your label needs the <em>country of origin</em>",
+  ["Imported products must state the country of origin (Art. 19(1)(a))",
+   "Example: \u201cMade in India\u201d, \u201cMade in Pakistan\u201d, \u201cMade in China\u201d",
+   "It belongs with the Responsible Person\u2019s name and address",
+   "Printed on the container and packaging: indelible, legible, visible",
+   "The address shown is your UK or EU Responsible Person, not the factory"]),
 ]
 
 def page_html(body, w, h, name):

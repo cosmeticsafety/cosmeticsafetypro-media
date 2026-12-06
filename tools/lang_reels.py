@@ -58,6 +58,7 @@ PALETTES = {
  "en-shipping": (_v("#2A0E0A", "#3D1812", "#FFF5F0", "#FBBF24"), _v("#FFFBEB", "#FFFFFF", "#2A0E0A", "#B45309")),  # oxblood + amber (4 Dec English reel: shipping perfume = dangerous goods)
  "en-clp": (_v("#151515", "#232323", "#F7F7F7", "#F97316"), _v("#FFF7ED", "#FFFFFF", "#151515", "#C2410C")),  # carbon + hazard orange (5 Dec English update reel: CLP label deadline 2030)
  "en-labelcheck": (_v("#0B1D51", "#142A6B", "#F4F6FF", "#FDBA8C"), _v("#FFF5EE", "#FFFFFF", "#0B1D51", "#C2410C")),  # dark cobalt + peach (6 Dec English lead reel: free label check)
+ "nl-borderline": (_v("#073B3A", "#0E4E4C", "#F0FDFA", "#C4B5FD"), _v("#F5F3FF", "#FFFFFF", "#073B3A", "#6D28D9")),  # deep jade + lavender (7 Dec nl reel: cosmetic or medicine?)
  "cs": (_v("#12203F", "#1C2E57", "#F5F7FB", "#FF5C5C"), _v("#F6F7FB", "#FFFFFF", "#12203F", "#D7141A")),  # ink navy + Czech red
 }
 
@@ -100,6 +101,7 @@ CTA = {
  "et": ("Enne lahkumist", "<em>Salvestage</em> see nimekiri", ["Salvestage see turuletuleku jaoks", "Jälgige meid ELi ja UK reeglite jaoks", "Tasuta kontroll: WhatsApp +44 7868 737497"]),
  "no": ("Før du går", "<em>Lagre</em> denne listen", ["Lagre den til lanseringen", "Følg oss for EU- og UK-regler", "Gratis sjekk: WhatsApp +44 7868 737497"]),
  "ro": ("Înainte să plecați", "<em>Salvați</em> această listă", ["Salvați-o pentru lansare", "Urmăriți-ne pentru regulile UE și UK", "Verificare gratuită: WhatsApp +44 7868 737497"]),
+ "nl": ("Voordat u gaat", "<em>Bewaar</em> deze checklist", ["Bewaar hem voor uw lancering", "Volg ons voor EU- &amp; VK-cosmeticaregels", "Gratis check: WhatsApp +44 7868 737497"]),
  "hr": ("Prije nego odete", "<em>Spremite</em> ovaj popis", ["Spremite ga za lansiranje", "Pratite nas za pravila EU i UK", "Besplatna provjera: WhatsApp +44 7868 737497"]),
 }
 

@@ -95,6 +95,7 @@ THEMES = {
  "2026-12-04": ("#F1EEF8", "#FFFFFF", "#22183A", "#047857"),  # ice lilac + emerald (post: distributor duties)
  "2026-12-05": ("#FDF8E1", "#FFFFFF", "#2A1630", "#86198F"),  # butter + plum magenta (post: packaging & CPSR)
  "2026-12-06": ("#F2ECE4", "#FFFFFF", "#2B1D14", "#9A5B13"),  # warm greige + cedar brown (post: beard oils / men's grooming)
+ "2026-12-07": ("#E8EEF6", "#FFFFFF", "#1E293B", "#A16207"),  # pale denim + mustard (post: country of origin on imported products)
 }
 
 # Reels get their OWN palette per day, different from that day's post (rule from 21 Oct 2026)
