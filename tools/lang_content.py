@@ -640,4 +640,23 @@ TOPICS = {
      ("or visit our website.", SITE)]),
   ]},
 
+ "en-rebrand": {
+  "base": "en", "out": "../2026-12-08-rebranding-makes-you-responsible-person-voiced",
+  "name": "English", "flag": "EN", "tts": ("piper", "en_GB-jenny_dioco-medium", 0.9),
+  "scenes": [
+   ("White label · UK &amp; EU", "Putting <em>your brand</em> on someone else's product?", True, [
+     ("Putting your brand on someone else's cosmetic product? Under UK and EU law, you may now be the Responsible Person.", None)]),
+   ("The rule", "When a seller <em>becomes</em> responsible", False, [
+     ("A distributor becomes the Responsible Person when it sells a product under its own name or trademark.", "Sold under your name or trademark"),
+     ("Or when it changes a product already on the market,", "You change the product or its label"),
+     ("in a way that could affect compliance.", "…in a way that could affect compliance")]),
+   ("Then you need", "Your own <em>paperwork</em>", False, [
+     ("Then the duties are yours: a product information file with a safety report,", "Your PIF + safety report (CPSR)"),
+     ("a notification on CPNP for the EU or SCPN for Great Britain,", "CPNP (EU) or SCPN (GB) notification"),
+     ("and a label with your name and address as the Responsible Person.", "Your name &amp; address on the label")]),
+   ("Cosmetic Safety Pro", "Rebranding? <em>Check first</em>", True, [
+     ("Planning a private label or rebrand? Message us on WhatsApp for a free check,", WA),
+     ("or visit our website.", SITE)]),
+  ]},
+
 }

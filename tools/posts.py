@@ -8,12 +8,12 @@ OUT = os.path.join(os.path.dirname(__file__), "..", "posts")
 os.makedirs(OUT, exist_ok=True)
 
 POSTS = [
- ("2026-12-07-country-of-origin-imported-cosmetics", "Importing cosmetics · UK &amp; EU", "Made abroad? Your label needs the <em>country of origin</em>",
-  ["Imported products must state the country of origin (Art. 19(1)(a))",
-   "Example: \u201cMade in India\u201d, \u201cMade in Pakistan\u201d, \u201cMade in China\u201d",
-   "It belongs with the Responsible Person\u2019s name and address",
-   "Printed on the container and packaging: indelible, legible, visible",
-   "The address shown is your UK or EU Responsible Person, not the factory"]),
+ ("2026-12-08-perfume-label-bottle-vs-box", "Perfume labelling \u00b7 UK &amp; EU", "Perfume label: what goes on the <em>bottle</em> vs the <em>box</em>?",
+  ["Bottle AND box: Responsible Person + address, ml, batch, precautions",
+   "The ingredient list (with allergens) may go on the box alone",
+   "Bottle too small? The batch number may appear on the box only",
+   "No space at all? Use a leaflet or tag + the \u201chand-in-book\u201d symbol",
+   "Under 5 ml (minis, samples): nominal content is not required"]),
 ]
 
 def page_html(body, w, h, name):
