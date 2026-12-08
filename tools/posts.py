@@ -8,12 +8,13 @@ OUT = os.path.join(os.path.dirname(__file__), "..", "posts")
 os.makedirs(OUT, exist_ok=True)
 
 POSTS = [
- ("2026-12-08-perfume-label-bottle-vs-box", "Perfume labelling \u00b7 UK &amp; EU", "Perfume label: what goes on the <em>bottle</em> vs the <em>box</em>?",
-  ["Bottle AND box: Responsible Person + address, ml, batch, precautions",
-   "The ingredient list (with allergens) may go on the box alone",
-   "Bottle too small? The batch number may appear on the box only",
-   "No space at all? Use a leaflet or tag + the \u201chand-in-book\u201d symbol",
-   "Under 5 ml (minis, samples): nominal content is not required"]),
+ ("2026-12-09-when-to-update-cpnp-scpn-notification", "Notification \u00b7 CPNP (EU) &amp; SCPN (GB)", "Changed something? When to <em>update</em> your CPNP / SCPN notification",
+  ["Product name or category changes",
+   "New Responsible Person, or the RP's address moves",
+   "New contact person or contact details",
+   "Formula change that alters the frame formulation",
+   "A nanomaterial or CMR substance is added",
+   "The law says: update \u201cwithout delay\u201d (Art. 13)"]),
 ]
 
 def page_html(body, w, h, name):

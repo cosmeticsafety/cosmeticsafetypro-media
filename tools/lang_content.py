@@ -659,4 +659,23 @@ TOPICS = {
      ("or visit our website.", SITE)]),
   ]},
 
+ "en-omnibus9": {
+  "base": "en", "out": "../2026-12-09-omnibus-ix-draft-bans-voiced",
+  "name": "English", "flag": "⚡", "tts": ("piper", "en_GB-jenny_dioco-medium", 0.82),
+  "scenes": [
+   ("⚡ Regulatory update · EU", "Using <em>CBD or BHA</em>? New EU limits are coming", True, [
+     ("Using C B D or B H A in your cosmetics? The EU has drafted new limits.", None)]),
+   ("The draft: Omnibus IX", "What the EU <em>plans</em>", False, [
+     ("A draft called Omnibus nine was notified to the W T O in July twenty twenty-six.", "Draft notified to WTO: July 2026"),
+     ("It adds sixteen substances to the banned list, Annex two.", "16 new bans (Annex II)"),
+     ("C B D: maximum zero point one nine percent. B H A: maximum zero point zero seven percent, and not in oral care or sprays you inhale.", "CBD max 0.19% · BHA max 0.07%")]),
+   ("Timing", "Draft, <em>not law</em> yet", False, [
+     ("Eleven bans linked to C M R classification are planned from the first of February twenty twenty-seven.", "CMR-linked bans: planned 1 Feb 2027"),
+     ("The others would follow twelve months after entry into force, with twenty-four months to sell old stock.", "Others: +12 months, sell-out +24"),
+     ("It is still a draft, and it does not apply in Great Britain.", "Still a draft · EU only, not GB")]),
+   ("Cosmetic Safety Pro", "<em>Free</em> formula check", True, [
+     ("Not sure if your formula is affected? Message us on WhatsApp for a free check,", WA),
+     ("or visit our website.", SITE)]),
+  ]},
+
 }

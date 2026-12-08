@@ -59,6 +59,7 @@ PALETTES = {
  "en-clp": (_v("#151515", "#232323", "#F7F7F7", "#F97316"), _v("#FFF7ED", "#FFFFFF", "#151515", "#C2410C")),  # carbon + hazard orange (5 Dec English update reel: CLP label deadline 2030)
  "en-labelcheck": (_v("#0B1D51", "#142A6B", "#F4F6FF", "#FDBA8C"), _v("#FFF5EE", "#FFFFFF", "#0B1D51", "#C2410C")),  # dark cobalt + peach (6 Dec English lead reel: free label check)
  "en-rebrand": (_v("#1E1B3A", "#2B2752", "#F5F3FF", "#6EE7B7"), _v("#F0FDF8", "#FFFFFF", "#1E1B3A", "#047857")),  # dark slate violet + mint (8 Dec English reel: rebranding = Responsible Person)
+ "en-omnibus9": (_v("#0F2A1D", "#173D2A", "#F0FDF4", "#F472B6"), _v("#FDF2F8", "#FFFFFF", "#0F2A1D", "#BE185D")),  # deep forest + hot pink (9 Dec English update reel: Omnibus IX draft)
  "nl-borderline": (_v("#073B3A", "#0E4E4C", "#F0FDFA", "#C4B5FD"), _v("#F5F3FF", "#FFFFFF", "#073B3A", "#6D28D9")),  # deep jade + lavender (7 Dec nl reel: cosmetic or medicine?)
  "cs": (_v("#12203F", "#1C2E57", "#F5F7FB", "#FF5C5C"), _v("#F6F7FB", "#FFFFFF", "#12203F", "#D7141A")),  # ink navy + Czech red
 }
