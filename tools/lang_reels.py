@@ -61,6 +61,7 @@ PALETTES = {
  "en-rebrand": (_v("#1E1B3A", "#2B2752", "#F5F3FF", "#6EE7B7"), _v("#F0FDF8", "#FFFFFF", "#1E1B3A", "#047857")),  # dark slate violet + mint (8 Dec English reel: rebranding = Responsible Person)
  "en-omnibus9": (_v("#0F2A1D", "#173D2A", "#F0FDF4", "#F472B6"), _v("#FDF2F8", "#FFFFFF", "#0F2A1D", "#BE185D")),  # deep forest + hot pink (9 Dec English update reel: Omnibus IX draft)
  "nl-borderline": (_v("#073B3A", "#0E4E4C", "#F0FDFA", "#C4B5FD"), _v("#F5F3FF", "#FFFFFF", "#073B3A", "#6D28D9")),  # deep jade + lavender (7 Dec nl reel: cosmetic or medicine?)
+ "pt-shades": (_v("#3B0A2A", "#521236", "#FFF7FB", "#FDE68A"), _v("#FEFCE8", "#FFFFFF", "#3B0A2A", "#A16207")),  # rosewood + butter yellow (10 Dec pt reel: shades & variants)
  "cs": (_v("#12203F", "#1C2E57", "#F5F7FB", "#FF5C5C"), _v("#F6F7FB", "#FFFFFF", "#12203F", "#D7141A")),  # ink navy + Czech red
 }
 
@@ -104,6 +105,7 @@ CTA = {
  "no": ("Før du går", "<em>Lagre</em> denne listen", ["Lagre den til lanseringen", "Følg oss for EU- og UK-regler", "Gratis sjekk: WhatsApp +44 7868 737497"]),
  "ro": ("Înainte să plecați", "<em>Salvați</em> această listă", ["Salvați-o pentru lansare", "Urmăriți-ne pentru regulile UE și UK", "Verificare gratuită: WhatsApp +44 7868 737497"]),
  "nl": ("Voordat u gaat", "<em>Bewaar</em> deze checklist", ["Bewaar hem voor uw lancering", "Volg ons voor EU- &amp; VK-cosmeticaregels", "Gratis check: WhatsApp +44 7868 737497"]),
+ "pt": ("Antes de sair", "<em>Guarde</em> esta lista", ["Guarde-a para o seu lançamento", "Siga-nos para as regras da UE e do Reino Unido", "Análise gratuita: WhatsApp +44 7868 737497"]),
  "hr": ("Prije nego odete", "<em>Spremite</em> ovaj popis", ["Spremite ga za lansiranje", "Pratite nas za pravila EU i UK", "Besplatna provjera: WhatsApp +44 7868 737497"]),
 }
 

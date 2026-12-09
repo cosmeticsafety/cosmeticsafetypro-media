@@ -430,6 +430,25 @@ LANGS = {
 
 # Topic reels (own script, not the checklist). Key = "<code>-<slug>"; "base" = language code (CTA/flag).
 TOPICS = {
+ "pt-shades": {
+  "base": "pt", "out": "pt-shades-and-variants",
+  "name": "Portuguese", "flag": "PT", "tts": ("piper", "pt_PT-tug\u00e3o-medium", 0.9),
+  "scenes": [
+   ("Cores e variantes \u00b7 UE", "Batom em <em>10 tons</em>? E a papelada?", True, [
+     ("Vai lançar um batom em dez tons? Cada tom precisa da sua própria papelada?", None)]),
+   ("A regra", "Cada tom é um <em>produto</em>", False, [
+     ("Para a lei europeia, cada tom que coloca no mercado é um produto cosmético.", None),
+     ("A avaliação de segurança precisa da fórmula exata de cada tom,", "Fórmula exata de cada tom"),
+     ("e cada corante tem de ser permitido, dentro dos limites do anexo quatro.", "Corantes do anexo IV"),
+     ("Confirme também que a notificação no portal CPNP cobre todos os tons.", "Todos os tons notificados no CPNP")]),
+   ("Um relatório para todos?", "Quando um <em>relatório</em> chega", False, [
+     ("Um único relatório de segurança para toda a gama é possível,", "Um relatório para a gama"),
+     ("mas só se os tons diferirem apenas nos corantes, sem impacto na segurança,", "Só muda o corante, sem impacto"),
+     ("e o avaliador tem de o justificar por escrito.", "Justificado pelo avaliador")]),
+   ("Cosmetic Safety Pro", "Verificação <em>gratuita</em> da sua gama", True, [
+     ("Tem uma gama com vários tons? Envie-nos as fórmulas para uma verificação gratuita pelo WhatsApp,", WA),
+     ("ou visite o nosso site.", SITE)]),
+  ]},
  "nl-borderline": {
   "base": "nl", "out": "nl-cosmetic-or-medicine",
   "name": "Dutch", "flag": "NL", "tts": ("piper", "nl_BE-nathalie-medium", 0.9),

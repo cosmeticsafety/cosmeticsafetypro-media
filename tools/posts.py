@@ -8,13 +8,13 @@ OUT = os.path.join(os.path.dirname(__file__), "..", "posts")
 os.makedirs(OUT, exist_ok=True)
 
 POSTS = [
- ("2026-12-09-when-to-update-cpnp-scpn-notification", "Notification \u00b7 CPNP (EU) &amp; SCPN (GB)", "Changed something? When to <em>update</em> your CPNP / SCPN notification",
-  ["Product name or category changes",
-   "New Responsible Person, or the RP's address moves",
-   "New contact person or contact details",
-   "Formula change that alters the frame formulation",
-   "A nanomaterial or CMR substance is added",
-   "The law says: update \u201cwithout delay\u201d (Art. 13)"]),
+ ("2026-12-10-microbiological-limits-safety-assessment", "Safety assessment \u00b7 Microbiology", "Is your product <em>clean</em> enough? Microbial limits",
+  ["Eye area, mucous membranes, under-3s: \u2264 100 CFU per g or ml",
+   "All other products: \u2264 1,000 CFU per g or ml",
+   "Not found in 1 g or ml: E. coli, P. aeruginosa, S. aureus, C. albicans",
+   "Specs for raw materials AND the finished product (Annex I, Part A)",
+   "Preservation challenge test results in your CPSR",
+   "Low-risk (e.g. &gt;20% alcohol)? Testing may be waived \u2014 justify it"]),
 ]
 
 def page_html(body, w, h, name):
