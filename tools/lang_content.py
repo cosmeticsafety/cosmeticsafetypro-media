@@ -697,4 +697,23 @@ TOPICS = {
      ("or visit our website.", SITE)]),
   ]},
 
+ "en-foodlook": {
+  "base": "en", "out": "../2026-12-11-cosmetics-that-look-like-food-voiced",
+  "name": "English", "flag": "EN", "tts": ("piper", "en_GB-jenny_dioco-medium", 0.9),
+  "scenes": [
+   ("Product safety · UK &amp; EU", "Bath bomb shaped like a <em>donut</em>?", True, [
+     ("Does your bath bomb or soap look like a donut, a cupcake or a sweet? It could be pulled from sale.", None)]),
+   ("The rule", "Looks like <em>food</em> = risk", False, [
+     ("A cosmetic must be safe, and that includes how it is presented.", "Safety includes presentation"),
+     ("If its shape, smell, colour or packaging could make a child think it is food,", "Shape, smell, colour, packaging"),
+     ("they may bite it, choke or swallow it. In Great Britain, the Food Imitations Safety Regulations also apply.", "Choking or poisoning risk")]),
+   ("Real case · GB 2026", "A donut bath bomb, <em>withdrawn</em>", False, [
+     ("In February twenty twenty-six, a donut shaped bath bomb with sugar strands was rated high risk in Great Britain,", "Donut bath bomb: HIGH risk"),
+     ("because children could mistake it for food and choke.", "Children could choke"),
+     ("It was withdrawn from the market. Your safety assessor should check the look of the product, not only the formula.", "Withdrawn from the market")]),
+   ("Cosmetic Safety Pro", "<em>Free</em> design check", True, [
+     ("Making novelty soaps or bath bombs? Message us on WhatsApp for a free check,", WA),
+     ("or visit our website.", SITE)]),
+  ]},
+
 }

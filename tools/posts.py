@@ -8,13 +8,13 @@ OUT = os.path.join(os.path.dirname(__file__), "..", "posts")
 os.makedirs(OUT, exist_ok=True)
 
 POSTS = [
- ("2026-12-10-microbiological-limits-safety-assessment", "Safety assessment \u00b7 Microbiology", "Is your product <em>clean</em> enough? Microbial limits",
-  ["Eye area, mucous membranes, under-3s: \u2264 100 CFU per g or ml",
-   "All other products: \u2264 1,000 CFU per g or ml",
-   "Not found in 1 g or ml: E. coli, P. aeruginosa, S. aureus, C. albicans",
-   "Specs for raw materials AND the finished product (Annex I, Part A)",
-   "Preservation challenge test results in your CPSR",
-   "Low-risk (e.g. &gt;20% alcohol)? Testing may be waived \u2014 justify it"]),
+ ("2026-12-11-ifra-certificate-myth", "Perfume myth \u00b7 IFRA", "Myth: \u201cMy supplier\u2019s <em>IFRA certificate</em> is enough\u201d",
+  ["IFRA Standards are voluntary industry self-regulation, not law",
+   "The certificate is your fragrance supplier\u2019s declaration \u2014 IFRA doesn\u2019t issue it",
+   "It covers the fragrance oil, not your finished product",
+   "Check your dose stays under the max % for YOUR product category",
+   "Allergen labelling needs a separate declaration (80+ in the EU)",
+   "You still need a CPSR, a PIF and CPNP/SCPN before you sell"]),
 ]
 
 def page_html(body, w, h, name):

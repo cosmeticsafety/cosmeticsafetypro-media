@@ -62,6 +62,7 @@ PALETTES = {
  "en-omnibus9": (_v("#0F2A1D", "#173D2A", "#F0FDF4", "#F472B6"), _v("#FDF2F8", "#FFFFFF", "#0F2A1D", "#BE185D")),  # deep forest + hot pink (9 Dec English update reel: Omnibus IX draft)
  "nl-borderline": (_v("#073B3A", "#0E4E4C", "#F0FDFA", "#C4B5FD"), _v("#F5F3FF", "#FFFFFF", "#073B3A", "#6D28D9")),  # deep jade + lavender (7 Dec nl reel: cosmetic or medicine?)
  "pt-shades": (_v("#3B0A2A", "#521236", "#FFF7FB", "#FDE68A"), _v("#FEFCE8", "#FFFFFF", "#3B0A2A", "#A16207")),  # rosewood + butter yellow (10 Dec pt reel: shades & variants)
+ "en-foodlook": (_v("#2B1B17", "#3D2820", "#FFF7ED", "#5EEAD4"), _v("#F0FDFA", "#FFFFFF", "#2B1B17", "#0F766E")),  # cocoa + aqua mint (11 Dec English reel: cosmetics that look like food)
  "cs": (_v("#12203F", "#1C2E57", "#F5F7FB", "#FF5C5C"), _v("#F6F7FB", "#FFFFFF", "#12203F", "#D7141A")),  # ink navy + Czech red
 }
 
