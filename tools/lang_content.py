@@ -716,4 +716,24 @@ TOPICS = {
      ("or visit our website.", SITE)]),
   ]},
 
+
+ "en-eudrsoap": {
+  "base": "en", "out": "../2026-12-12-eudr-palm-soap-voiced",
+  "name": "English", "flag": "⚡", "tts": ("piper", "en_GB-jenny_dioco-medium", 0.9),
+  "scenes": [
+   ("⚡ Regulatory update · EU", "Selling <em>palm oil soap</em> in the EU?", True, [
+     ("Selling soap made with palm oil in the EU? Deforestation rules now cover it.", None)]),
+   ("New: Reg (EU) 2026/2102", "Soap joins the <em>EUDR</em>", False, [
+     ("The EU deforestation regulation now lists soap that contains, or was made using, oil palm.", "Palm-based soap now in scope"),
+     ("That covers bar soap, other soaps, and some palm-derived fatty acids.", "Bars, other soaps, fatty acids"),
+     ("For these products, the rules apply from the thirtieth of December twenty twenty-seven.", "Applies from 30 Dec 2027")]),
+   ("What you will need", "Prove it's <em>deforestation-free</em>", False, [
+     ("The business placing it on the EU market must submit a due diligence statement.", "Due diligence statement"),
+     ("The palm oil must come from land not deforested after the thirty-first of December twenty twenty, and be produced legally.", "No deforestation after 31 Dec 2020"),
+     ("Start asking your suppliers for origin data now.", "Ask suppliers for origin data now")]),
+   ("Cosmetic Safety Pro", "<em>Free</em> compliance check", True, [
+     ("Making or importing palm oil soap? Message us on WhatsApp for a free check,", WA),
+     ("or visit our website.", SITE)]),
+  ]},
+
 }

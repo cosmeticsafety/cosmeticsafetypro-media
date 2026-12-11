@@ -99,6 +99,7 @@ THEMES = {
  "2026-12-08": ("#FBF4EC", "#FFFFFF", "#2A1520", "#BE185D"),  # vanilla + deep rose (post: perfume label bottle vs box)
  "2026-12-09": ("#EEF5E1", "#FFFFFF", "#10233F", "#0E4C92"),  # pistachio + ocean blue (post: when to update CPNP/SCPN notification)
  "2026-12-10": ("#E7F6F2", "#FFFFFF", "#1C1436", "#5B21B6"),  # pale seafoam + deep violet (post: microbiological limits)
+ "2026-12-12": ("#F1F5F9", "#FFFFFF", "#0F172A", "#115E59"),  # cool mist + deep teal (post: Trading Standards visit)
  "2026-12-11": ("#EEF0FB", "#FFFFFF", "#1E1B3A", "#9D174D"),  # pale periwinkle + raspberry (post: IFRA certificate myth)
 }
 

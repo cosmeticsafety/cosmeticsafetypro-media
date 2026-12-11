@@ -8,13 +8,13 @@ OUT = os.path.join(os.path.dirname(__file__), "..", "posts")
 os.makedirs(OUT, exist_ok=True)
 
 POSTS = [
- ("2026-12-11-ifra-certificate-myth", "Perfume myth \u00b7 IFRA", "Myth: \u201cMy supplier\u2019s <em>IFRA certificate</em> is enough\u201d",
-  ["IFRA Standards are voluntary industry self-regulation, not law",
-   "The certificate is your fragrance supplier\u2019s declaration \u2014 IFRA doesn\u2019t issue it",
-   "It covers the fragrance oil, not your finished product",
-   "Check your dose stays under the max % for YOUR product category",
-   "Allergen labelling needs a separate declaration (80+ in the EU)",
-   "You still need a CPSR, a PIF and CPNP/SCPN before you sell"]),
+ ("2026-12-12-trading-standards-visit", "GB inspection \u00b7 Be ready", "Trading Standards visit? <em>Have these ready</em>",
+  ["A UK Responsible Person, named on your label",
+   "Your PIF, in English, at the address in your SCPN",
+   "A CPSR signed and dated by a qualified safety assessor",
+   "SCPN notification done before you started selling",
+   "Manufacturing method + GMP statement in the PIF",
+   "Your supply chain: which distributors you supplied (keep 3 years)"]),
 ]
 
 def page_html(body, w, h, name):
