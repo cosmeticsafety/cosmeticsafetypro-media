@@ -736,4 +736,25 @@ TOPICS = {
      ("or visit our website.", SITE)]),
   ]},
 
+ "en-pifcheck": {
+  "base": "en", "out": "../2026-12-13-free-pif-gap-check-voiced",
+  "name": "English", "flag": "EN", "tts": ("piper", "en_GB-jenny_dioco-medium", 0.9),
+  "scenes": [
+   ("💬 Free PIF check · UK &amp; EU", "Would your PIF pass an <em>inspection</em> today?", True, [
+     ("Would your product information file pass an inspection today? Check these five parts.", None)]),
+   ("The law: Article 11", "What your PIF <em>must</em> contain", False, [
+     ("A description that clearly links the file to your product.", "Product description"),
+     ("Your cosmetic product safety report, the C P S R.", "CPSR (safety report)"),
+     ("The manufacturing method, and a good manufacturing practice statement.", "Manufacturing method + GMP"),
+     ("Proof of the effects you claim, where needed.", "Proof of claimed effects"),
+     ("And data on any animal testing.", "Animal testing data")]),
+   ("Gap check", "Where files <em>fall short</em>", False, [
+     ("Does your safety report match today's formula and packaging?", "CPSR matches today's formula"),
+     ("Is it signed by a qualified safety assessor?", "Signed by a qualified assessor"),
+     ("Is the file kept up to date, and kept for ten years after the last batch?", "Updated · kept 10 years")]),
+   ("Cosmetic Safety Pro", "<em>Free</em> PIF gap check", True, [
+     ("Not sure? Message us on WhatsApp for a free P I F and C P S R gap check,", WA),
+     ("or visit our website.", SITE)]),
+  ]},
+
 }

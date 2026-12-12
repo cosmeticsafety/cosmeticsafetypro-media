@@ -8,13 +8,13 @@ OUT = os.path.join(os.path.dirname(__file__), "..", "posts")
 os.makedirs(OUT, exist_ok=True)
 
 POSTS = [
- ("2026-12-12-trading-standards-visit", "GB inspection \u00b7 Be ready", "Trading Standards visit? <em>Have these ready</em>",
-  ["A UK Responsible Person, named on your label",
-   "Your PIF, in English, at the address in your SCPN",
-   "A CPSR signed and dated by a qualified safety assessor",
-   "SCPN notification done before you started selling",
-   "Manufacturing method + GMP statement in the PIF",
-   "Your supply chain: which distributors you supplied (keep 3 years)"]),
+ ("2026-12-13-essential-oils-cosmetic-or-clp", "Essential oils \u00b7 UK &amp; EU", "Essential oils: <em>cosmetic</em> or CLP product?",
+  ["For skin, hair or body (e.g. massage oil) = cosmetic",
+   "Cosmetic = CPSR, RP, CPNP/SCPN + cosmetic label",
+   "For diffusers or room scent = CLP chemical mixture",
+   "CLP label: pictograms + H-statements from the SDS",
+   "H304 can mean child-resistant cap + tactile warning",
+   "\u201cRelieves pain\u201d claims can make it a medicine"]),
 ]
 
 def page_html(body, w, h, name):
