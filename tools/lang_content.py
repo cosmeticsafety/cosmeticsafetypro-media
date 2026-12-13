@@ -430,6 +430,25 @@ LANGS = {
 
 # Topic reels (own script, not the checklist). Key = "<code>-<slug>"; "base" = language code (CTA/flag).
 TOPICS = {
+ "sv-influencer": {
+  "base": "sv", "out": "sv-influencer-collab-responsible-person",
+  "name": "Swedish", "flag": "SE", "tts": ("piper", "sv_SE-alma-medium", 0.8),
+  "scenes": [
+   ("Influencer-samarbete \u00b7 EU", "Egen produkt med en <em>influencer</em>? Vem ansvarar?", True, [
+     ("Lanserar du en kosmetisk produkt tillsammans med en influencer? Vem är egentligen ansvarig enligt lagen?", None)]),
+   ("Regeln", "Namnet på förpackningen <em>avgör</em>", False, [
+     ("Enligt EU:s kosmetikaförordning räknas den som säljer produkten under sitt eget namn eller varumärke som tillverkare.", "Eget namn eller varumärke = tillverkare"),
+     ("Tillverkaren är ansvarig person, om inte någon annan har utsetts skriftligt.", "Ansvarig person, om inget skriftligt mandat"),
+     ("Bestäm därför i avtalet vem som är ansvarig person.", "Skriv in det i avtalet")]),
+   ("Ansvarig person", "Det här måste <em>finnas</em>", False, [
+     ("Den ansvariga personen ser till att det finns en säkerhetsrapport och en produktinformationsfil,", "Säkerhetsrapport (CPSR) + PIF"),
+     ("en anmälan i CPNP innan försäljning,", "CPNP-anmälan före försäljning"),
+     ("och svensk text för innehåll, hållbarhet, varningar och funktion.", "Svenska på etiketten"),
+     ("Och tänk på att influencerns inlägg också räknas som påståenden om produkten.", "Inlägg = produktpåståenden")]),
+   ("Cosmetic Safety Pro", "<em>Gratis</em> koll av ert samarbete", True, [
+     ("Planerar ni ett samarbete? Skicka oss produkten för en kostnadsfri kontroll via WhatsApp,", WA),
+     ("eller besök vår webbplats.", SITE)]),
+  ]},
  "pt-shades": {
   "base": "pt", "out": "pt-shades-and-variants",
   "name": "Portuguese", "flag": "PT", "tts": ("piper", "pt_PT-tug\u00e3o-medium", 0.9),

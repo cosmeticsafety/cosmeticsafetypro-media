@@ -65,6 +65,7 @@ PALETTES = {
  "en-foodlook": (_v("#2B1B17", "#3D2820", "#FFF7ED", "#5EEAD4"), _v("#F0FDFA", "#FFFFFF", "#2B1B17", "#0F766E")),  # cocoa + aqua mint (11 Dec English reel: cosmetics that look like food)
  "en-eudrsoap": (_v("#052E16", "#0B3D22", "#F0FDF4", "#FB923C"), _v("#FFF7ED", "#FFFFFF", "#052E16", "#C2410C")),  # dark palm green + mango (12 Dec English update reel: EUDR palm soap)
  "en-pifcheck": (_v("#3F0D12", "#561A20", "#FFF5F5", "#7DD3FC"), _v("#F0F9FF", "#FFFFFF", "#3F0D12", "#0369A1")),  # deep burgundy + sky blue (13 Dec English lead reel: free PIF/CPSR gap check)
+ "sv-influencer": (_v("#2A1E2C", "#3A2A3D", "#FFF8F0", "#FCD34D"), _v("#FFFBEB", "#FFFFFF", "#2A1E2C", "#B45309")),  # aubergine grey + honey (14 Dec sv reel: influencer collab products)
  "cs": (_v("#12203F", "#1C2E57", "#F5F7FB", "#FF5C5C"), _v("#F6F7FB", "#FFFFFF", "#12203F", "#D7141A")),  # ink navy + Czech red
 }
 
@@ -95,6 +96,7 @@ def say(text, tts):
 # End-card call to action, per language: (kicker, title, [save line, follow line, WhatsApp line]).
 # Add an entry for every new language (natural native wording); falls back to English.
 CTA = {
+ "sv": ("Innan du går", "<em>Spara</em> den här checklistan", ["Spara den inför din lansering", "Följ oss för EU- och UK-regler", "Gratis koll: WhatsApp +44 7868 737497"]),
  "en": ("Before you go", "<em>Save</em> this checklist", ["Save it for your launch", "Follow for UK &amp; EU cosmetic rules", "Free check: WhatsApp +44 7868 737497"]),
  "sl": ("Preden greste", "<em>Shranite</em> ta seznam", ["Shranite ga za lansiranje", "Sledite nam za pravila EU in UK", "Brezplačen pregled: WhatsApp +44 7868 737497"]),
  "lv": ("Pirms dodaties tālāk", "<em>Saglabājiet</em> šo sarakstu", ["Saglabājiet to produkta laišanai tirgū", "Sekojiet mums par ES un AK noteikumiem", "Bezmaksas pārbaude: WhatsApp +44 7868 737497"]),
