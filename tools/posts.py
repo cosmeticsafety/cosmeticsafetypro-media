@@ -8,13 +8,13 @@ OUT = os.path.join(os.path.dirname(__file__), "..", "posts")
 os.makedirs(OUT, exist_ok=True)
 
 POSTS = [
- ("2026-12-14-selling-in-switzerland-or-norway", "Beyond the EU \u00b7 CH &amp; NO", "Selling in <em>Switzerland</em> or Norway?",
-  ["Norway (EEA): rules nearly identical to EU 1223/2009",
-   "Norway: CPNP notification by the Responsible Person",
-   "Norway: warnings + function in Norwegian on the label",
-   "Switzerland: own law, no CPNP or pre-market notification",
-   "Switzerland: warnings in German, French or Italian",
-   "Switzerland: PIF ready for cantonal labs on request"]),
+ ("2026-12-15-fluoride-toothpaste-mouthwash-rules", "Oral care \u00b7 UK &amp; EU", "Fluoride <em>toothpaste</em> &amp; mouthwash: 6 rules",
+  ["Fluoride max 0.15% (as F) in oral products",
+   "Mixing fluoride compounds? Total F still max 0.15%",
+   "Label names the compound, e.g. \u201cContains sodium fluoride\u201d",
+   "Toothpaste 0.1\u20130.15% F: under-6s pea-sized amount warning",
+   "Plus: other fluoride sources? Consult a dentist or doctor",
+   "Still a cosmetic: CPSR, Responsible Person, CPNP/SCPN"]),
 ]
 
 def page_html(body, w, h, name):

@@ -776,4 +776,23 @@ TOPICS = {
      ("or visit our website.", SITE)]),
   ]},
 
+ "en-madeabroad": {
+  "base": "en", "out": "../2026-12-15-made-in-pakistan-india-selling-uk-voiced",
+  "name": "English", "flag": "EN", "tts": ("piper", "en_GB-jenny_dioco-medium", 0.85),
+  "scenes": [
+   ("Made abroad · Selling in the UK", "Made in Pakistan or India? <em>4 steps</em> to sell in the UK", True, [
+     ("Made in Pakistan or India, and selling in the UK? Do these four steps before your first sale.", None)]),
+   ("Steps 1 and 2", "Who is <em>responsible</em>?", False, [
+     ("Step one: a Responsible Person with a real UK address. No P O box, no mail forwarding.", "UK Responsible Person · real UK address"),
+     ("If you import the products, you are that person, unless you appoint one in writing.", "Importer = RP, unless appointed in writing"),
+     ("Step two: a safety report by a qualified safety assessor, before you sell.", "Safety report by a qualified assessor")]),
+   ("Steps 3 and 4", "Before the <em>first sale</em>", False, [
+     ("Step three: notify every product to the Office for Product Safety and Standards, through S C P N.", "SCPN notification to OPSS"),
+     ("Step four: the label shows the UK Responsible Person's name and address, and the country of origin.", "Label: UK RP address + country of origin"),
+     ("And keep a product information file in English, for ten years after the last batch.", "PIF in English · kept 10 years")]),
+   ("Cosmetic Safety Pro", "<em>Free</em> UK import check", True, [
+     ("Making products abroad? Message us on WhatsApp for a free check,", WA),
+     ("or visit our website.", SITE)]),
+  ]},
+
 }
