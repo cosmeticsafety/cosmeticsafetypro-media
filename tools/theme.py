@@ -102,6 +102,7 @@ THEMES = {
  "2026-12-12": ("#F1F5F9", "#FFFFFF", "#0F172A", "#115E59"),  # cool mist + deep teal (post: Trading Standards visit)
  "2026-12-13": ("#F3EEFA", "#FFFFFF", "#1F1B2E", "#4D5B12"),  # pale lavender + deep olive (post: essential oils cosmetic or CLP)
  "2026-12-14": ("#E4EEF4", "#FFFFFF", "#0F1E2E", "#C8102E"),  # glacier blue + alpine red (post: selling in Switzerland or Norway)
+ "2026-12-16": ("#EEF2FF", "#FFFFFF", "#1E1B4B", "#B45309"),  # pale indigo + amber brown (post: batch numbers & traceability)
  "2026-12-15": ("#E9F7EF", "#FFFFFF", "#0F2A1F", "#BE123C"),  # toothpaste mint + crimson (post: fluoride toothpaste/mouthwash limits)
  "2026-12-11": ("#EEF0FB", "#FFFFFF", "#1E1B3A", "#9D174D"),  # pale periwinkle + raspberry (post: IFRA certificate myth)
 }

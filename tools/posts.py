@@ -8,13 +8,13 @@ OUT = os.path.join(os.path.dirname(__file__), "..", "posts")
 os.makedirs(OUT, exist_ok=True)
 
 POSTS = [
- ("2026-12-15-fluoride-toothpaste-mouthwash-rules", "Oral care \u00b7 UK &amp; EU", "Fluoride <em>toothpaste</em> &amp; mouthwash: 6 rules",
-  ["Fluoride max 0.15% (as F) in oral products",
-   "Mixing fluoride compounds? Total F still max 0.15%",
-   "Label names the compound, e.g. \u201cContains sodium fluoride\u201d",
-   "Toothpaste 0.1\u20130.15% F: under-6s pea-sized amount warning",
-   "Plus: other fluoride sources? Consult a dentist or doctor",
-   "Still a cosmetic: CPSR, Responsible Person, CPNP/SCPN"]),
+ ("2026-12-16-batch-numbers-traceability", "Traceability \u00b7 UK &amp; EU", "Batch numbers: <em>small code</em>, big job",
+  ["Every pack needs a batch number or reference",
+   "Too small? It may go on the outer box only",
+   "Link each batch to your production records (GMP)",
+   "Record who you supplied, and keep it 3 years",
+   "A problem with one batch? Recall just that batch",
+   "No batch number = a label that fails inspection"]),
 ]
 
 def page_html(body, w, h, name):

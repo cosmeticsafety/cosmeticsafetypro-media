@@ -795,4 +795,23 @@ TOPICS = {
      ("or visit our website.", SITE)]),
   ]},
 
+ "en-silvernano": {
+  "base": "en", "out": "../2026-12-16-uk-nano-silver-cmr-ban-voiced",
+  "name": "English", "flag": "⚡", "tts": ("piper", "en_GB-jenny_dioco-medium", 0.9),
+  "scenes": [
+   ("⚡ Regulatory update · UK", "Nano <em>silver</em> in your formula? The UK is banning it", True, [
+     ("Nano silver in your formula? Great Britain is banning it in cosmetics.", None)]),
+   ("New UK law: SI 2026/109", "<em>13</em> more CMR bans", False, [
+     ("A new UK law adds thirteen more C M R substances to the banned list.", "13 CMR substances added to Annex II"),
+     ("They include silver, in nano and massive forms.", "Includes silver (nano + massive)"),
+     ("Others can hide in raw materials, as impurities or residues.", "Some hide in raw materials")]),
+   ("The deadlines", "Two dates to <em>save</em>", False, [
+     ("From the twenty third of March twenty twenty-seven, no new products with them on the GB market.", "23 Mar 2027: no new placing"),
+     ("Products already on the market can be sold until the twenty second of September twenty twenty-seven.", "22 Sep 2027: last day to sell"),
+     ("Ask your suppliers now, and update your safety report if you reformulate.", "Check suppliers · update your CPSR")]),
+   ("Cosmetic Safety Pro", "<em>Free</em> ingredient check", True, [
+     ("Not sure if your formula is affected? Message us on WhatsApp for a free check,", WA),
+     ("or visit our website.", SITE)]),
+  ]},
+
 }

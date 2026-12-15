@@ -66,6 +66,7 @@ PALETTES = {
  "en-eudrsoap": (_v("#052E16", "#0B3D22", "#F0FDF4", "#FB923C"), _v("#FFF7ED", "#FFFFFF", "#052E16", "#C2410C")),  # dark palm green + mango (12 Dec English update reel: EUDR palm soap)
  "en-pifcheck": (_v("#3F0D12", "#561A20", "#FFF5F5", "#7DD3FC"), _v("#F0F9FF", "#FFFFFF", "#3F0D12", "#0369A1")),  # deep burgundy + sky blue (13 Dec English lead reel: free PIF/CPSR gap check)
  "en-madeabroad": (_v("#0B3B2E", "#134E3D", "#F0FDF7", "#FDBA74"), _v("#FFF7ED", "#FFFFFF", "#0B3B2E", "#C2410C")),  # deep bottle green + apricot (15 Dec English reel: made in Pakistan/India, selling in UK)
+ "en-silvernano": (_v("#0F172A", "#1E293B", "#F8FAFC", "#C4B5FD"), _v("#F5F3FF", "#FFFFFF", "#0F172A", "#6D28D9")),  # midnight slate + silver lilac (16 Dec English update reel: UK nano silver + 13 CMR bans)
  "sv-influencer": (_v("#2A1E2C", "#3A2A3D", "#FFF8F0", "#FCD34D"), _v("#FFFBEB", "#FFFFFF", "#2A1E2C", "#B45309")),  # aubergine grey + honey (14 Dec sv reel: influencer collab products)
  "cs": (_v("#12203F", "#1C2E57", "#F5F7FB", "#FF5C5C"), _v("#F6F7FB", "#FFFFFF", "#12203F", "#D7141A")),  # ink navy + Czech red
 }
