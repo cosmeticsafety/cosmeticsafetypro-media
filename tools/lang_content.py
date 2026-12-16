@@ -430,6 +430,25 @@ LANGS = {
 
 # Topic reels (own script, not the checklist). Key = "<code>-<slug>"; "base" = language code (CTA/flag).
 TOPICS = {
+ "cs-salon": {
+  "base": "cs", "out": "cs-salon-professional-products",
+  "name": "Czech", "flag": "CZ", "tts": ("piper", "cs_CZ-jirka-medium", 0.75),
+  "scenes": [
+   ("Salonní produkty \u00b7 EU", "Jen pro <em>salony</em>? Pravidla platí stejně", True, [
+     ("Prodáváte produkty jen pro salony? Pravidla platí úplně stejně.", None)]),
+   ("Pravidlo", "Profesionální = <em>kosmetika</em>", False, [
+     ("Barvy na vlasy nebo gely na nehty pro salony jsou podle práva EU kosmetika.", "Salonní produkty = kosmetika"),
+     ("Musí být bezpečné i při běžné práci v salonu.", "Bezpečné i při práci v salonu"),
+     ("Nápis pro profesionály vás povinností nezbaví.", "„Pro profesionály“ nic neruší")]),
+   ("Co potřebujete", "Stejné <em>dokumenty</em>", False, [
+     ("Potřebujete odpovědnou osobu v EU,", "Odpovědná osoba v EU"),
+     ("zprávu o bezpečnosti a PIF,", "Zpráva o bezpečnosti (CPSR) + PIF"),
+     ("oznámení v CPNP před prodejem,", "Oznámení CPNP před prodejem"),
+     ("a na etiketě upozornění pro profesionály.", "Upozornění pro profesionály na etiketě")]),
+   ("Cosmetic Safety Pro", "<em>Bezplatná</em> kontrola salonní řady", True, [
+     ("Máte salonní řadu? Pošlete ji na bezplatnou kontrolu přes WhatsApp,", WA),
+     ("nebo navštivte náš web.", SITE)]),
+  ]},
  "sv-influencer": {
   "base": "sv", "out": "sv-influencer-collab-responsible-person",
   "name": "Swedish", "flag": "SE", "tts": ("piper", "sv_SE-alma-medium", 0.8),

@@ -68,6 +68,7 @@ PALETTES = {
  "en-madeabroad": (_v("#0B3B2E", "#134E3D", "#F0FDF7", "#FDBA74"), _v("#FFF7ED", "#FFFFFF", "#0B3B2E", "#C2410C")),  # deep bottle green + apricot (15 Dec English reel: made in Pakistan/India, selling in UK)
  "en-silvernano": (_v("#0F172A", "#1E293B", "#F8FAFC", "#C4B5FD"), _v("#F5F3FF", "#FFFFFF", "#0F172A", "#6D28D9")),  # midnight slate + silver lilac (16 Dec English update reel: UK nano silver + 13 CMR bans)
  "sv-influencer": (_v("#2A1E2C", "#3A2A3D", "#FFF8F0", "#FCD34D"), _v("#FFFBEB", "#FFFFFF", "#2A1E2C", "#B45309")),  # aubergine grey + honey (14 Dec sv reel: influencer collab products)
+ "cs-salon": (_v("#231942", "#33265A", "#FBF7FF", "#F5D0A9"), _v("#FFF7ED", "#FFFFFF", "#231942", "#B45309")),  # salon violet + champagne (17 Dec cs reel: salon/professional-use products)
  "cs": (_v("#12203F", "#1C2E57", "#F5F7FB", "#FF5C5C"), _v("#F6F7FB", "#FFFFFF", "#12203F", "#D7141A")),  # ink navy + Czech red
 }
 
@@ -99,6 +100,7 @@ def say(text, tts):
 # Add an entry for every new language (natural native wording); falls back to English.
 CTA = {
  "sv": ("Innan du går", "<em>Spara</em> den här checklistan", ["Spara den inför din lansering", "Följ oss för EU- och UK-regler", "Gratis koll: WhatsApp +44 7868 737497"]),
+ "cs": ("Než odejdete", "<em>Uložte</em> si tento přehled", ["Uložte si ho na uvedení produktu", "Sledujte nás: pravidla EU a UK", "Bezplatná kontrola: WhatsApp +44 7868 737497"]),
  "en": ("Before you go", "<em>Save</em> this checklist", ["Save it for your launch", "Follow for UK &amp; EU cosmetic rules", "Free check: WhatsApp +44 7868 737497"]),
  "sl": ("Preden greste", "<em>Shranite</em> ta seznam", ["Shranite ga za lansiranje", "Sledite nam za pravila EU in UK", "Brezplačen pregled: WhatsApp +44 7868 737497"]),
  "lv": ("Pirms dodaties tālāk", "<em>Saglabājiet</em> šo sarakstu", ["Saglabājiet to produkta laišanai tirgū", "Sekojiet mums par ES un AK noteikumiem", "Bezmaksas pārbaude: WhatsApp +44 7868 737497"]),

@@ -8,13 +8,13 @@ OUT = os.path.join(os.path.dirname(__file__), "..", "posts")
 os.makedirs(OUT, exist_ok=True)
 
 POSTS = [
- ("2026-12-16-batch-numbers-traceability", "Traceability \u00b7 UK &amp; EU", "Batch numbers: <em>small code</em>, big job",
-  ["Every pack needs a batch number or reference",
-   "Too small? It may go on the outer box only",
-   "Link each batch to your production records (GMP)",
-   "Record who you supplied, and keep it 3 years",
-   "A problem with one batch? Recall just that batch",
-   "No batch number = a label that fails inspection"]),
+ ("2026-12-17-sccs-opinions-your-formula", "EU ingredient safety \u00b7 SCCS", "New SCCS opinion? <em>Check your formula</em>",
+  ["SCCS = the EU's independent safety committee",
+   "It assesses ingredients and safe levels",
+   "Not law yet: the Commission amends the Annexes",
+   "Draft opinions open for comment (4+ weeks)",
+   "Oct 2026: heliotropin + acetophenone opinions",
+   "GB: SAG-CS advises OPSS. Watch both"]),
 ]
 
 def page_html(body, w, h, name):
