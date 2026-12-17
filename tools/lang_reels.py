@@ -69,6 +69,7 @@ PALETTES = {
  "en-silvernano": (_v("#0F172A", "#1E293B", "#F8FAFC", "#C4B5FD"), _v("#F5F3FF", "#FFFFFF", "#0F172A", "#6D28D9")),  # midnight slate + silver lilac (16 Dec English update reel: UK nano silver + 13 CMR bans)
  "sv-influencer": (_v("#2A1E2C", "#3A2A3D", "#FFF8F0", "#FCD34D"), _v("#FFFBEB", "#FFFFFF", "#2A1E2C", "#B45309")),  # aubergine grey + honey (14 Dec sv reel: influencer collab products)
  "cs-salon": (_v("#231942", "#33265A", "#FBF7FF", "#F5D0A9"), _v("#FFF7ED", "#FFFFFF", "#231942", "#B45309")),  # salon violet + champagne (17 Dec cs reel: salon/professional-use products)
+ "en-organic": (_v("#231A0E", "#33270F", "#FBFAF2", "#BEF264"), _v("#F7FEE7", "#FFFFFF", "#231A0E", "#4D7C0F")),  # earth brown + leaf lime (18 Dec English reel: organic/COSMOS certificates are not legal compliance)
  "cs": (_v("#12203F", "#1C2E57", "#F5F7FB", "#FF5C5C"), _v("#F6F7FB", "#FFFFFF", "#12203F", "#D7141A")),  # ink navy + Czech red
 }
 

@@ -8,13 +8,13 @@ OUT = os.path.join(os.path.dirname(__file__), "..", "posts")
 os.makedirs(OUT, exist_ok=True)
 
 POSTS = [
- ("2026-12-17-sccs-opinions-your-formula", "EU ingredient safety \u00b7 SCCS", "New SCCS opinion? <em>Check your formula</em>",
-  ["SCCS = the EU's independent safety committee",
-   "It assesses ingredients and safe levels",
-   "Not law yet: the Commission amends the Annexes",
-   "Draft opinions open for comment (4+ weeks)",
-   "Oct 2026: heliotropin + acetophenone opinions",
-   "GB: SAG-CS advises OPSS. Watch both"]),
+ ("2026-12-18-launching-in-january-timeline", "Launch planning \u00b7 UK &amp; EU", "Launching in January? <em>Start compliance now</em>",
+  ["Lock the final formula + get supplier documents",
+   "Stability + challenge test (the challenge test alone runs 28 days)",
+   "CPSR signed by a qualified safety assessor",
+   "Responsible Person appointed + PIF ready",
+   "Label checked: RP address, INCI, batch, PAO, warnings",
+   "CPNP / SCPN notification BEFORE the first sale"]),
 ]
 
 def page_html(body, w, h, name):

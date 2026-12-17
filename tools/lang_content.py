@@ -833,4 +833,25 @@ TOPICS = {
      ("or visit our website.", SITE)]),
   ]},
 
+
+ "en-organic": {
+  "base": "en", "out": "../2026-12-18-organic-cosmos-not-legal-compliance-voiced",
+  "name": "English", "flag": "EN", "tts": ("piper", "en_GB-jenny_dioco-medium", 0.9),
+  "scenes": [
+   ("Organic brands · UK &amp; EU", "Certified organic? That doesn't make it <em>legal</em> to sell", True, [
+     ("Your product is certified organic. Does that mean it is legal to sell in the UK or the EU? No.", None)]),
+   ("What COSMOS is", "A <em>private</em> standard", False, [
+     ("COSMOS is a private standard, owned by a non-profit association in Belgium.", "Private standard, not law"),
+     ("It checks where your ingredients come from, and how they are processed.", "Ingredient origin + processing"),
+     ("For the organic label, it also sets minimum organic content.", "Minimum organic content"),
+     ("And the standard itself says you must still comply with the cosmetics regulation.", "Says: comply with the law too")]),
+   ("What the law still needs", "The certificate <em>doesn't replace</em>", False, [
+     ("A Responsible Person, and a safety report signed by a qualified assessor.", "Responsible Person + CPSR"),
+     ("A product information file, and notification before you sell.", "PIF + CPNP / SCPN"),
+     ("A compliant label, and organic claims backed by evidence.", "Label + evidenced claims")]),
+   ("Cosmetic Safety Pro", "<em>Free</em> compliance check", True, [
+     ("Selling organic or natural cosmetics? Message us on WhatsApp for a free check,", WA),
+     ("or visit our website.", SITE)]),
+  ]},
+
 }
