@@ -854,4 +854,23 @@ TOPICS = {
      ("or visit our website.", SITE)]),
   ]},
 
+ "en-k1oxide": {
+  "base": "en", "out": "../2026-12-19-vitamin-k1-oxide-sccs-not-safe-voiced",
+  "name": "English", "flag": "⚡", "tts": ("piper", "en_GB-jenny_dioco-medium", 0.9),
+  "scenes": [
+   ("⚡ Regulatory update · EU", "Vitamin K1 oxide in your eye cream? EU experts say <em>not safe</em>", True, [
+     ("Vitamin K one oxide in your eye cream? The E U's safety experts just said: not safe.", None)]),
+   ("SCCS preliminary opinion", "<em>Not safe</em> at up to 1%", False, [
+     ("The E U's Scientific Committee on Consumer Safety looked at phytonadione epoxide, vitamin K one oxide.", "Opinion SCCS/1690/26 (Nov 2026)"),
+     ("It found it not safe in cosmetics at concentrations up to one percent.", "Not safe at up to 1%"),
+     ("The reasons: severe allergic skin reactions, and not enough data to set a safe level.", "Skin allergy · no safe level set")]),
+   ("What happens next", "Not a ban <em>yet</em>", False, [
+     ("This is a preliminary opinion, open for comments until the eleventh of January twenty twenty-seven.", "Comments until 11 Jan 2027"),
+     ("After the final opinion, the Commission can change the annexes and restrict it.", "Then: possible EU restriction"),
+     ("Check your eye creams and redness serums now, and review your safety report.", "Check formulas · review your CPSR")]),
+   ("Cosmetic Safety Pro", "<em>Free</em> ingredient check", True, [
+     ("Using vitamin K one oxide? Message us on WhatsApp for a free check,", WA),
+     ("or visit our website.", SITE)]),
+  ]},
+
 }

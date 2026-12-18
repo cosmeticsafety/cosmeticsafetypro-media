@@ -8,13 +8,13 @@ OUT = os.path.join(os.path.dirname(__file__), "..", "posts")
 os.makedirs(OUT, exist_ok=True)
 
 POSTS = [
- ("2026-12-18-launching-in-january-timeline", "Launch planning \u00b7 UK &amp; EU", "Launching in January? <em>Start compliance now</em>",
-  ["Lock the final formula + get supplier documents",
-   "Stability + challenge test (the challenge test alone runs 28 days)",
-   "CPSR signed by a qualified safety assessor",
-   "Responsible Person appointed + PIF ready",
-   "Label checked: RP address, INCI, batch, PAO, warnings",
-   "CPNP / SCPN notification BEFORE the first sale"]),
+ ("2026-12-19-nominal-content-e-mark", "Labelling \u00b7 UK &amp; EU", "What does the <em>\u212e</em> next to \u201c50 ml\u201d mean?",
+  ["Nominal content by weight or volume on every pack (Art 19)",
+   "Not needed under 5 g / 5 ml, free samples or single-use packs",
+   "Use metric units: g or ml",
+   "\u212e = packed under the average quantity system",
+   "On average, packs must hold at least the stated amount",
+   "\u212e is optional in the UK \u2013 only use it if you meet the rules"]),
 ]
 
 def page_html(body, w, h, name):
