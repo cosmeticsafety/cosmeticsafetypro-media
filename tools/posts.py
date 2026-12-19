@@ -8,13 +8,13 @@ OUT = os.path.join(os.path.dirname(__file__), "..", "posts")
 os.makedirs(OUT, exist_ok=True)
 
 POSTS = [
- ("2026-12-19-nominal-content-e-mark", "Labelling \u00b7 UK &amp; EU", "What does the <em>\u212e</em> next to \u201c50 ml\u201d mean?",
-  ["Nominal content by weight or volume on every pack (Art 19)",
-   "Not needed under 5 g / 5 ml, free samples or single-use packs",
-   "Use metric units: g or ml",
-   "\u212e = packed under the average quantity system",
-   "On average, packs must hold at least the stated amount",
-   "\u212e is optional in the UK \u2013 only use it if you meet the rules"]),
+ ("2026-12-20-aerosol-cosmetics-two-rulebooks", "Aerosols \u00b7 UK &amp; EU", "Selling a spray? <em>Two</em> rulebooks apply",
+  ["Cosmetics rules: CPSR, RP, CPNP / SCPN",
+   "Plus the Aerosol Dispensers rules (Dir. 75/324/EEC)",
+   "\u201c3\u201d symbol (inverted epsilon) = aerosol conformity",
+   "Filling batch code + name &amp; address of who markets it",
+   "Flammability: \u201cDanger\u201d or \u201cWarning\u201d + P102",
+   "Max size: metal 1,000 ml \u00b7 glass / plastic 150\u2013220 ml"]),
 ]
 
 def page_html(body, w, h, name):

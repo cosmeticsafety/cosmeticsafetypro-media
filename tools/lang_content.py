@@ -873,4 +873,23 @@ TOPICS = {
      ("or visit our website.", SITE)]),
   ]},
 
+ "en-perfumelabel": {
+  "base": "en", "out": "../2026-12-20-send-us-your-perfume-label-voiced",
+  "name": "English", "flag": "EN", "tts": ("piper", "en_GB-jenny_dioco-medium", 0.9),
+  "scenes": [
+   ("💬 Free perfume label check", "Selling perfume? Your label may be <em>missing</em> something", True, [
+     ("Selling perfume in the UK or EU? Your label may be missing something. Here's what we check first.", None)]),
+   ("What we check first", "The <em>basics</em>", False, [
+     ("The name and address of your Responsible Person, in the UK or EU. Not your factory.", "Responsible Person in UK / EU"),
+     ("The nominal content, in millilitres.", "Nominal content in ml"),
+     ("And a batch number on every pack.", "Batch number on every pack")]),
+   ("The perfume trap", "Fragrance <em>allergens</em>", False, [
+     ("Your fragrance goes in the ingredient list as parfum.", "Fragrance = \u201cparfum\u201d"),
+     ("In the E U, allergens above zero point zero zero one percent in leave-on products must be named one by one.", "Allergens &gt; 0.001% named (leave-on)"),
+     ("Since the thirty-first of July twenty twenty-six, new stock must follow the longer E U list, with fifty-six more allergens.", "EU: 56 more allergens since 31 Jul 2026")]),
+   ("Cosmetic Safety Pro", "<em>Free</em> perfume label check", True, [
+     ("Send us a photo of your perfume label on WhatsApp for a free check,", WA),
+     ("or visit our website.", SITE)]),
+  ]},
+
 }

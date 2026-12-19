@@ -108,6 +108,7 @@ THEMES = {
  "2026-12-11": ("#EEF0FB", "#FFFFFF", "#1E1B3A", "#9D174D"),  # pale periwinkle + raspberry (post: IFRA certificate myth)
  "2026-12-18": ("#EEF2F6", "#FFFFFF", "#1C2533", "#EA580C"),  # pale steel + tangerine (post: launching in January? compliance timeline)
  "2026-12-19": ("#FEFCE8", "#FFFFFF", "#1E2A3A", "#334E68"),  # pale lemon + slate blue (post: nominal content & e-mark)
+ "2026-12-20": ("#ECFEFF", "#FFFFFF", "#1A1530", "#A21CAF"),  # pale cyan + deep magenta (post: aerosol cosmetics, two sets of rules)
 }
 
 # Reels get their OWN palette per day, different from that day's post (rule from 21 Oct 2026)
