@@ -8,13 +8,13 @@ OUT = os.path.join(os.path.dirname(__file__), "..", "posts")
 os.makedirs(OUT, exist_ok=True)
 
 POSTS = [
- ("2026-12-20-aerosol-cosmetics-two-rulebooks", "Aerosols \u00b7 UK &amp; EU", "Selling a spray? <em>Two</em> rulebooks apply",
-  ["Cosmetics rules: CPSR, RP, CPNP / SCPN",
-   "Plus the Aerosol Dispensers rules (Dir. 75/324/EEC)",
-   "\u201c3\u201d symbol (inverted epsilon) = aerosol conformity",
-   "Filling batch code + name &amp; address of who markets it",
-   "Flammability: \u201cDanger\u201d or \u201cWarning\u201d + P102",
-   "Max size: metal 1,000 ml \u00b7 glass / plastic 150\u2013220 ml"]),
+ ("2026-12-21-vegan-cruelty-free-claims", "Claims \u00b7 UK &amp; EU", "\u201cVegan\u201d or \u201ccruelty-free\u201d? Say it <em>right</em>",
+  ["\u201cNot tested on animals\u201d: only if you AND your suppliers never tested",
+   "No ingredients tested on animals by others for new cosmetics",
+   "Don\u2019t sell legal compliance as a special benefit",
+   "\u201cVegan\u201d has no legal definition: check every ingredient",
+   "Beeswax, lanolin, carmine, honey = animal-derived",
+   "Keep supplier declarations as evidence in your PIF"]),
 ]
 
 def page_html(body, w, h, name):

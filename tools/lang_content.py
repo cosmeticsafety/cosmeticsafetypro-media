@@ -873,6 +873,24 @@ TOPICS = {
      ("or visit our website.", SITE)]),
   ]},
 
+ "da-custom": {
+  "base": "da", "out": "da-custom-blends-safety-assessment",
+  "name": "Danish", "flag": "DK", "tts": ("piper", "da_DK-talesyntese-medium", 0.9),
+  "scenes": [
+   ("Skræddersyet kosmetik \u00b7 EU", "Blander du efter ordre? Det skal <em>stadig</em> vurderes", True, [
+     ("Blander du parfume eller hudpleje efter kundens ønske? Hver blanding skal stadig sikkerhedsvurderes.", None)]),
+   ("Reglen", "Hver blanding er <em>kosmetik</em>", False, [
+     ("En skræddersyet blanding er et kosmetisk produkt efter EU-reglerne.", "Skræddersyet blanding = kosmetik"),
+     ("Sikkerhedsvurderingen skal være klar, før kunden får produktet.", "Sikkerhedsvurdering før salg"),
+     ("Den skal dække hver ingrediens i den færdige formel.", "Hver ingrediens i den færdige formel")]),
+   ("Sådan gør du", "Planlæg <em>alle</em> kombinationer", False, [
+     ("Fastlæg på forhånd, hvilke ingredienser og mængder kunden kan vælge.", "Faste ingredienser og grænser"),
+     ("Lad sikkerhedsvurderingen dække alle mulige kombinationer.", "Vurdering af alle kombinationer"),
+     ("Og husk ansvarlig person, CPNP-anmeldelse, batchnummer og en fuld etiket.", "Ansvarlig person · CPNP · batchnr. · etiket")]),
+   ("Cosmetic Safety Pro", "<em>Gratis</em> tjek af dit koncept", True, [
+     ("Laver du skræddersyede produkter? Send os dit koncept til et gratis tjek via WhatsApp,", WA),
+     ("eller besøg vores hjemmeside.", SITE)]),
+  ]},
  "en-perfumelabel": {
   "base": "en", "out": "../2026-12-20-send-us-your-perfume-label-voiced",
   "name": "English", "flag": "EN", "tts": ("piper", "en_GB-jenny_dioco-medium", 0.9),

@@ -71,6 +71,7 @@ PALETTES = {
  "cs-salon": (_v("#231942", "#33265A", "#FBF7FF", "#F5D0A9"), _v("#FFF7ED", "#FFFFFF", "#231942", "#B45309")),  # salon violet + champagne (17 Dec cs reel: salon/professional-use products)
  "en-organic": (_v("#231A0E", "#33270F", "#FBFAF2", "#BEF264"), _v("#F7FEE7", "#FFFFFF", "#231A0E", "#4D7C0F")),  # earth brown + leaf lime (18 Dec English reel: organic/COSMOS certificates are not legal compliance)
  "en-k1oxide": (_v("#1E0B2E", "#2E1245", "#FAF5FF", "#22D3EE"), _v("#ECFEFF", "#FFFFFF", "#1E0B2E", "#0E7490")),  # midnight plum + electric cyan (19 Dec ⚡ reel: SCCS vitamin K1 oxide not safe)
+ "da-custom": (_v("#1A1440", "#271F57", "#FFF7ED", "#FDBA74"), _v("#FFF7ED", "#FFFFFF", "#1A1440", "#C2410C")),  # indigo night + apricot (21 Dec da reel: made-to-order custom blends)
  "en-perfumelabel": (_v("#0B2530", "#12333F", "#F2FAFB", "#FB7185"), _v("#FFF1F2", "#FFFFFF", "#0B2530", "#BE123C")),  # navy teal + coral blush (20 Dec 💬 lead reel: send us your perfume label)
  "cs": (_v("#12203F", "#1C2E57", "#F5F7FB", "#FF5C5C"), _v("#F6F7FB", "#FFFFFF", "#12203F", "#D7141A")),  # ink navy + Czech red
 }
@@ -118,6 +119,7 @@ CTA = {
  "ro": ("Înainte să plecați", "<em>Salvați</em> această listă", ["Salvați-o pentru lansare", "Urmăriți-ne pentru regulile UE și UK", "Verificare gratuită: WhatsApp +44 7868 737497"]),
  "nl": ("Voordat u gaat", "<em>Bewaar</em> deze checklist", ["Bewaar hem voor uw lancering", "Volg ons voor EU- &amp; VK-cosmeticaregels", "Gratis check: WhatsApp +44 7868 737497"]),
  "pt": ("Antes de sair", "<em>Guarde</em> esta lista", ["Guarde-a para o seu lançamento", "Siga-nos para as regras da UE e do Reino Unido", "Análise gratuita: WhatsApp +44 7868 737497"]),
+ "da": ("Før du går", "<em>Gem</em> denne tjekliste", ["Gem den til din lancering", "Følg os for EU- og UK-regler", "Gratis tjek: WhatsApp +44 7868 737497"]),
  "hr": ("Prije nego odete", "<em>Spremite</em> ovaj popis", ["Spremite ga za lansiranje", "Pratite nas za pravila EU i UK", "Besplatna provjera: WhatsApp +44 7868 737497"]),
 }
 
