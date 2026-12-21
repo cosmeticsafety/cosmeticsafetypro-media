@@ -910,4 +910,23 @@ TOPICS = {
      ("or visit our website.", SITE)]),
   ]},
 
+ "en-edpedt": {
+  "base": "en", "out": "../2026-12-22-edp-edt-not-legal-categories-voiced",
+  "name": "English", "flag": "EN", "tts": ("piper", "en_GB-jenny_dioco-medium", 0.84),
+  "scenes": [
+   ("Perfume brands \u00b7 UK &amp; EU", "EDP or EDT? The law <em>doesn't</em> define them", True, [
+     ("E D P or E D T? The cosmetics law doesn't define either. Here's what your safety report needs instead.", None)]),
+   ("The names", "Marketing <em>terms</em>, not law", False, [
+     ("Eau de parfum, eau de toilette and parfum have no legal definition in the U K or E U cosmetics rules.", "No legal definition"),
+     ("There is no legal percentage for each name, and brands use different ranges.", "No legal % \u00b7 ranges vary"),
+     ("So two products called eau de parfum can have very different strengths.", "Same name \u2260 same strength")]),
+   ("What your CPSR needs", "The <em>real</em> percentage", False, [
+     ("Your safety assessor needs the exact formula, including the percentage of fragrance oil.", "Exact % of fragrance oil"),
+     ("IFRA limits are set as the maximum level in the finished product, so your dose decides if you comply.", "IFRA limits = level in the finished product"),
+     ("And fragrance allergens above zero point zero zero one percent in the finished perfume must be named on the label.", "Allergens &gt; 0.001% named on label")]),
+   ("Cosmetic Safety Pro", "<em>Free</em> perfume formula check", True, [
+     ("Launching a perfume? Message us on WhatsApp for a free check,", WA),
+     ("or visit our website.", SITE)]),
+  ]},
+
 }

@@ -110,6 +110,7 @@ THEMES = {
  "2026-12-19": ("#FEFCE8", "#FFFFFF", "#1E2A3A", "#334E68"),  # pale lemon + slate blue (post: nominal content & e-mark)
  "2026-12-20": ("#ECFEFF", "#FFFFFF", "#1A1530", "#A21CAF"),  # pale cyan + deep magenta (post: aerosol cosmetics, two sets of rules)
  "2026-12-21": ("#F2F7EC", "#FFFFFF", "#1F1A14", "#7C2D12"),  # pale leaf + walnut brown (post: vegan & cruelty-free claims)
+ "2026-12-22": ("#F4F1EA", "#FFFFFF", "#1A2230", "#155E75"),  # warm stone + deep teal-blue (post: soap, body butter, bath bombs = cosmetics?)
 }
 
 # Reels get their OWN palette per day, different from that day's post (rule from 21 Oct 2026)

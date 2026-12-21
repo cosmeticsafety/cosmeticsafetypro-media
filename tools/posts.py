@@ -8,13 +8,13 @@ OUT = os.path.join(os.path.dirname(__file__), "..", "posts")
 os.makedirs(OUT, exist_ok=True)
 
 POSTS = [
- ("2026-12-21-vegan-cruelty-free-claims", "Claims \u00b7 UK &amp; EU", "\u201cVegan\u201d or \u201ccruelty-free\u201d? Say it <em>right</em>",
-  ["\u201cNot tested on animals\u201d: only if you AND your suppliers never tested",
-   "No ingredients tested on animals by others for new cosmetics",
-   "Don\u2019t sell legal compliance as a special benefit",
-   "\u201cVegan\u201d has no legal definition: check every ingredient",
-   "Beeswax, lanolin, carmine, honey = animal-derived",
-   "Keep supplier declarations as evidence in your PIF"]),
+ ("2026-12-22-soap-body-butter-bath-bombs-cosmetics", "Soap &amp; bath makers \u00b7 UK &amp; EU", "Soap, body butter, bath bombs: <em>cosmetics</em>?",
+  ["Intended use decides: cleaning, scenting or caring for skin = cosmetic",
+   "Hand and body soap bars = cosmetic (named in the law\u2019s examples)",
+   "Bath bombs, bath salts and bath oils = cosmetic",
+   "Body butters, creams and lotions = cosmetic",
+   "Laundry or dish soap = detergent rules, not cosmetic rules",
+   "Cosmetic = Responsible Person, CPSR, PIF, CPNP/SCPN, label"]),
 ]
 
 def page_html(body, w, h, name):
