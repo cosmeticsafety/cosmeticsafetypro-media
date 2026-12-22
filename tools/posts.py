@@ -8,13 +8,12 @@ OUT = os.path.join(os.path.dirname(__file__), "..", "posts")
 os.makedirs(OUT, exist_ok=True)
 
 POSTS = [
- ("2026-12-22-soap-body-butter-bath-bombs-cosmetics", "Soap &amp; bath makers \u00b7 UK &amp; EU", "Soap, body butter, bath bombs: <em>cosmetics</em>?",
-  ["Intended use decides: cleaning, scenting or caring for skin = cosmetic",
-   "Hand and body soap bars = cosmetic (named in the law\u2019s examples)",
-   "Bath bombs, bath salts and bath oils = cosmetic",
-   "Body butters, creams and lotions = cosmetic",
-   "Laundry or dish soap = detergent rules, not cosmetic rules",
-   "Cosmetic = Responsible Person, CPSR, PIF, CPNP/SCPN, label"]),
+ ("2026-12-23-how-to-choose-a-responsible-person", "Choosing a Responsible Person \u00b7 UK &amp; EU", "5 questions to ask your <em>Responsible Person</em>",
+  ["Are you based in the UK / EU at a real address (not a PO box)?",
+   "Will we sign a written mandate that names you as RP?",
+   "Will you keep my PIF at the address on my label, ready for authorities?",
+   "Who does the CPNP / SCPN notification before I sell?",
+   "How do you handle serious side-effect reports and recalls?"]),
 ]
 
 def page_html(body, w, h, name):

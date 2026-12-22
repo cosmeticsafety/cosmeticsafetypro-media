@@ -929,4 +929,23 @@ TOPICS = {
      ("or visit our website.", SITE)]),
   ]},
 
+ "en-mpsreport": {
+  "base": "en", "out": "../2026-12-23-uk-mps-beauty-regulation-gaps-voiced",
+  "name": "English", "flag": "⚡", "tts": ("piper", "en_GB-jenny_dioco-medium", 0.8),
+  "scenes": [
+   ("⚡ Regulatory update · UK", "Selling beauty in the UK? MPs say the rules have <em>gaps</em>", True, [
+     ("Selling beauty products in the U K? M Ps say the rules have gaps. Here's what could change.", None)]),
+   ("Commons committee report", "4 Nov 2026: <em>what MPs found</em>", False, [
+     ("In November, the Commons Science and Technology Committee reported on hair and beauty products.", "Report published 4 Nov 2026"),
+     ("The committee heard that ballpoint pens are more regulated than some beauty products.", "“Ballpoint pens are more regulated”"),
+     ("The Government has two months to respond. No law has changed yet.", "Government reply due · law unchanged")]),
+   ("What MPs want", "Possible <em>changes</em>", False, [
+     ("Bring injectable and inhalable beauty products, like fat dissolvers and tanning nasal sprays, into U K cosmetics law.", "Injectables &amp; inhalables into UK cosmetics law"),
+     ("Bring online marketplace safety duties into force within twelve months.", "Marketplace duties within 12 months"),
+     ("And create one single route to report harm.", "One route to report harm")]),
+   ("Your duties today", "Same rules <em>right now</em>", True, [
+     ("Today your duties stay the same: a U K Responsible Person, a safety report, a product file and S C P N notification. Want a free check? Message us on WhatsApp,", WA),
+     ("or visit our website.", SITE)]),
+  ]},
+
 }
