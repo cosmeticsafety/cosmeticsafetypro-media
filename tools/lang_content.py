@@ -948,4 +948,23 @@ TOPICS = {
      ("or visit our website.", SITE)]),
   ]},
 
+ "en-filters": {
+  "base": "en", "out": "../2026-12-24-filters-before-after-photos-asa-voiced",
+  "name": "English", "flag": "EN", "tts": ("piper", "en_GB-jenny_dioco-medium", 0.9),
+  "scenes": [
+   ("Beauty ads \u00b7 UK", "Filter on your beauty ad? It can be <em>misleading</em>", True, [
+     ("Using a beauty filter on your product video? In the U K, that ad can be ruled misleading.", None)]),
+   ("ASA rulings", "Filters <em>exaggerate</em> results", False, [
+     ("The A S A ruled against two tanning ads on Instagram, because filters made the skin look darker.", "2 tan ads ruled misleading"),
+     ("Its advice: don't use filters on photos or videos that show what the product does.", "No filter on the result you promise"),
+     ("The brand must prove the ad is not misleading, so agree this with your influencers.", "Put it in influencer contracts")]),
+   ("Before &amp; after photos", "They must be <em>genuine</em>", False, [
+     ("Keep signed and dated proof that before and after photos are real and not manipulated.", "Signed, dated proof they're real"),
+     ("Don't retouch anything linked to how the product works, like lashes in a mascara ad.", "No retouching of the result"),
+     ("And a small disclaimer does not fix a misleading image.", "A disclaimer won't fix it")]),
+   ("Your claims", "Show results <em>honestly</em>", True, [
+     ("Cosmetic claims must be truthful and backed by evidence. Want a free check of your ads and claims? Message us on WhatsApp,", WA),
+     ("or visit our website.", SITE)]),
+  ]},
+
 }

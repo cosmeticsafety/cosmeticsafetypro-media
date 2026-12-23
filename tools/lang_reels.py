@@ -75,6 +75,7 @@ PALETTES = {
  "en-perfumelabel": (_v("#0B2530", "#12333F", "#F2FAFB", "#FB7185"), _v("#FFF1F2", "#FFFFFF", "#0B2530", "#BE123C")),  # navy teal + coral blush (20 Dec 💬 lead reel: send us your perfume label)
  "en-edpedt": (_v("#111827", "#1F2937", "#FAF5FF", "#E879F9"), _v("#FDF4FF", "#FFFFFF", "#111827", "#A21CAF")),  # graphite blue + orchid fuchsia (22 Dec English reel: EDP/EDT not legal categories)
  "en-mpsreport": (_v("#00382B", "#0B4A3A", "#F0FDF4", "#FACC15"), _v("#FEFCE8", "#FFFFFF", "#00382B", "#A16207")),  # Commons green + gold (23 Dec ⚡ reel: UK MPs report on beauty regulation gaps)
+ "en-filters": (_v("#2B0B1E", "#3D1230", "#FFF1F2", "#FCA5A5"), _v("#FFF1F2", "#FFFFFF", "#2B0B1E", "#BE123C")),  # dark mulberry + salmon (24 Dec reel: filters & before/after photos in beauty ads, ASA)
  "cs": (_v("#12203F", "#1C2E57", "#F5F7FB", "#FF5C5C"), _v("#F6F7FB", "#FFFFFF", "#12203F", "#D7141A")),  # ink navy + Czech red
 }
 

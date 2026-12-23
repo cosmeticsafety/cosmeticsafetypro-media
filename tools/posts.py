@@ -8,12 +8,12 @@ OUT = os.path.join(os.path.dirname(__file__), "..", "posts")
 os.makedirs(OUT, exist_ok=True)
 
 POSTS = [
- ("2026-12-23-how-to-choose-a-responsible-person", "Choosing a Responsible Person \u00b7 UK &amp; EU", "5 questions to ask your <em>Responsible Person</em>",
-  ["Are you based in the UK / EU at a real address (not a PO box)?",
-   "Will we sign a written mandate that names you as RP?",
-   "Will you keep my PIF at the address on my label, ready for authorities?",
-   "Who does the CPNP / SCPN notification before I sell?",
-   "How do you handle serious side-effect reports and recalls?"]),
+ ("2026-12-24-old-stock-after-a-rule-change", "Rule changes \u00b7 UK &amp; EU", "Rule changed? What happens to your <em>old stock</em>?",
+  ["Date 1 \u201cplacing on the market\u201d: no NEW units of the old version after it",
+   "Date 2 \u201cmaking available\u201d: old stock must be off shops and websites",
+   "EU allergens: new units from 31 Jul 2026, old stock until 31 Jul 2028",
+   "UK 4-MBC ban: placing stopped 15 Jul 2026, old stock until 14 Jan 2027",
+   "Check stock at distributors and retailers too, not just your warehouse"]),
 ]
 
 def page_html(body, w, h, name):
