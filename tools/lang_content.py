@@ -967,4 +967,30 @@ TOPICS = {
      ("or visit our website.", SITE)]),
   ]},
 
+ "en-12rules": {
+  "base": "en", "out": "../2026-12-25-12-quick-cosmetic-rules-voiced",
+  "name": "English", "flag": "EN", "tts": ("piper", "en_GB-jenny_dioco-medium", 0.78),
+  "scenes": [
+   ("12 rules \u00b7 UK &amp; EU", "Selling cosmetics in 2027? <em>12 rules</em> in 40 seconds", True, [
+     ("Selling cosmetics in the U K or E U? Twelve quick rules.", None)]),
+   ("Rules 1\u20134", "Before you <em>sell</em>", False, [
+     ("One. Perfume, soap and beard oil are cosmetics.", "Perfume, soap, beard oil = cosmetics"),
+     ("Two. A safety report before sale.", "Safety report (CPSR) before sale"),
+     ("Three. A U K or E U Responsible Person.", "UK/EU Responsible Person"),
+     ("Four. Notify on C P N P or S C P N.", "Notify: CPNP (EU) \u00b7 SCPN (GB)")]),
+   ("Rules 5\u20138", "On your <em>label</em>", False, [
+     ("Five. A batch number on every pack.", "Batch number on every pack"),
+     ("Six. Ingredients, even on testers.", "Ingredients, even on testers"),
+     ("Seven. Name allergens above zero point zero zero one percent in leave-on.", "Allergens &gt;0.001% leave-on"),
+     ("Eight. Key details in the local language.", "Local language where you sell")]),
+   ("Rules 9\u201312", "Stay <em>compliant</em>", False, [
+     ("Nine. Keep the P I F ten years.", "Keep the PIF 10 years"),
+     ("Ten. Captions count as claims.", "Captions = product claims"),
+     ("Eleven. Your brand, your responsibility.", "Your brand = your responsibility"),
+     ("Twelve. New formula? Update everything.", "New formula = update everything")]),
+   ("Free check", "Ready for <em>2027</em>?", True, [
+     ("Free check before your launch? Message us on WhatsApp,", WA),
+     ("or visit our website.", SITE)]),
+  ]},
+
 }

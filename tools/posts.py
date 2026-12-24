@@ -8,13 +8,14 @@ OUT = os.path.join(os.path.dirname(__file__), "..", "posts")
 os.makedirs(OUT, exist_ok=True)
 
 POSTS = [
- ("2026-12-24-old-stock-after-a-rule-change", "Rule changes \u00b7 UK &amp; EU", "Rule changed? What happens to your <em>old stock</em>?",
-  ["Date 1 \u201cplacing on the market\u201d: no NEW units of the old version after it",
-   "Date 2 \u201cmaking available\u201d: old stock must be off shops and websites",
-   "EU allergens: new units from 31 Jul 2026, old stock until 31 Jul 2028",
-   "UK 4-MBC ban: placing stopped 15 Jul 2026, old stock until 14 Jan 2027",
-   "Check stock at distributors and retailers too, not just your warehouse"]),
+ ("2026-12-25-seasons-greetings-free-check-january", "Season\u2019s greetings \u00b7 UK &amp; EU", "Merry Christmas! Launching in 2027? Get a <em>free check</em>",
+  ["Thank you to every brand that worked with us in 2026",
+   "Free label check: send us a photo of your label",
+   "Free gap check of your PIF and safety report",
+   "UK, EU or both? We tell you exactly what you need",
+   "Book your January slot on WhatsApp today"]),
 ]
+
 
 def page_html(body, w, h, name):
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>{CSS}{theme_css(name)}</style></head>
