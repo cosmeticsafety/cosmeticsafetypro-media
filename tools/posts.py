@@ -8,12 +8,12 @@ OUT = os.path.join(os.path.dirname(__file__), "..", "posts")
 os.makedirs(OUT, exist_ok=True)
 
 POSTS = [
- ("2026-12-25-seasons-greetings-free-check-january", "Season\u2019s greetings \u00b7 UK &amp; EU", "Merry Christmas! Launching in 2027? Get a <em>free check</em>",
-  ["Thank you to every brand that worked with us in 2026",
-   "Free label check: send us a photo of your label",
-   "Free gap check of your PIF and safety report",
-   "UK, EU or both? We tell you exactly what you need",
-   "Book your January slot on WhatsApp today"]),
+ ("2026-12-26-deodorant-vs-antiperspirant-both-cosmetics", "Deodorants \u00b7 UK &amp; EU", "Deodorant or antiperspirant? <em>Both</em> are cosmetics",
+  ["Both are cosmetics (Reg 1223/2009 lists them): CPSR, RP, CPNP/SCPN",
+   "Masks odour or reduces sweat = cosmetic. &ldquo;Treats hyperhidrosis&rdquo; = medicine claim",
+   "EU aluminium limits from 1 Jan 2027: 7.73% non-spray, 3.24% spray (as Al)",
+   "Non-compliant EU stock off shelves by 1 Jul 2028 &middot; GB not covered",
+   "&ldquo;48h protection&rdquo;? Keep test evidence for every claim"]),
 ]
 
 

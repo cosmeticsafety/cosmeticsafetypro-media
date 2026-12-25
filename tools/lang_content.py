@@ -993,4 +993,23 @@ TOPICS = {
      ("or visit our website.", SITE)]),
   ]},
 
+ "en-henna": {
+  "base": "en", "out": "../2026-12-26-black-henna-ppd-not-allowed-voiced",
+  "name": "English", "flag": "EN", "tts": ("piper", "en_GB-jenny_dioco-medium", 0.78),
+  "scenes": [
+   ("Henna &amp; mehndi \u00b7 UK &amp; EU", "Selling \u201cblack henna\u201d? It can be <em>illegal</em>", True, [
+     ("Selling black henna or mehndi cones in the U K or E U? Check for P P D first.", None)]),
+   ("What is black henna?", "Often it\u2019s <em>not henna</em>", False, [
+     ("Most black henna is not henna at all. It contains P P D, a chemical used in hair dyes.", "PPD = a hair dye chemical"),
+     ("Real henna stains the skin orange to brown, not black.", "Real henna = orange-brown"),
+     ("P P D on skin can cause blisters, burns, scars and a lifelong allergy.", "Blisters, burns, lifelong allergy")]),
+   ("The rule", "PPD is <em>not for skin</em>", False, [
+     ("Under the cosmetics rules, P P D is allowed only in oxidative hair dyes and professional eyelash tints.", "Only hair dye &amp; pro lash tint"),
+     ("Using it on skin, like temporary tattoos, is illegal in the U K and E U.", "On skin = illegal (UK &amp; EU)"),
+     ("Hair dyes with P P D must even warn that black henna tattoos may increase your risk of allergy.", "Hair dye warning names black henna")]),
+   ("Henna cones", "Sell henna <em>safely</em>", True, [
+     ("Henna for skin is a cosmetic: check every ingredient and get a safety report before you sell. Want a free check? Message us on WhatsApp,", WA),
+     ("or visit our website.", SITE)]),
+  ]},
+
 }
