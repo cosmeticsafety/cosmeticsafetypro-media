@@ -1012,4 +1012,23 @@ TOPICS = {
      ("or visit our website.", SITE)]),
   ]},
 
+"en-tattoo": {
+  "base": "en", "out": "../2026-12-27-tattoo-pmu-inks-not-cosmetics-voiced",
+  "name": "English", "flag": "EN", "tts": ("piper", "en_GB-jenny_dioco-medium", 0.78),
+  "scenes": [
+   ("Tattoo &amp; PMU inks \u00b7 EU", "Selling tattoo or PMU ink? It\u2019s <em>not</em> a cosmetic", True, [
+     ("Selling tattoo ink or permanent make-up pigments in the E U? Different rules apply.", None)]),
+   ("Which law?", "Not the <em>cosmetics</em> rules", False, [
+     ("Tattoo and P M U inks are not cosmetics. In the E U they fall under the chemicals law, REACH.", "Chemicals law: REACH"),
+     ("The rule is Annex seventeen, entry seventy-five, from Regulation 2020 slash 2081.", "Annex XVII entry 75 \u00b7 Reg (EU) 2020/2081"),
+     ("It has applied since 4 January 2022, and to Pigment Blue fifteen three and Pigment Green seven since 4 January 2023.", "Since 4 Jan 2022 \u00b7 Blue 15:3 &amp; Green 7: 2023")]),
+   ("The label", "Every ink must <em>say</em>", False, [
+     ("Mixture for use in tattoos or permanent make-up.", "\u201cMixture for use in tattoos or permanent make-up\u201d"),
+     ("A batch number, and the ingredient list in descending order.", "Batch number + ingredient list"),
+     ("Plus safety instructions, in the language of each country where you sell. Ink without the statement must not be used.", "Safety instructions, local language")]),
+   ("PMU &amp; tattoo brands", "Get your ink <em>checked</em>", True, [
+     ("Great Britain has separate rules, so check both markets. Want a free check? Message us on WhatsApp,", WA),
+     ("or visit our website.", SITE)]),
+  ]},
+
 }

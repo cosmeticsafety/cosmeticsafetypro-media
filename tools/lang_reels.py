@@ -78,6 +78,7 @@ PALETTES = {
  "en-filters": (_v("#2B0B1E", "#3D1230", "#FFF1F2", "#FCA5A5"), _v("#FFF1F2", "#FFFFFF", "#2B0B1E", "#BE123C")),  # dark mulberry + salmon (24 Dec reel: filters & before/after photos in beauty ads, ASA)
  "en-12rules": (_v("#0A2620", "#123A31", "#F0FDF4", "#F4C542"), _v("#F7F5EA", "#FFFFFF", "#0A2620", "#8A6A00")),  # deep spruce + gold (25 Dec reel: 12 quick cosmetic rules)
  "en-henna": (_v("#2A0F14", "#3D1820", "#FFF8F0", "#D4C14A"), _v("#FEFCE8", "#FFFFFF", "#2A0F14", "#854D0E")),  # black cherry + mehndi olive gold (26 Dec reel: black henna / PPD on skin not allowed)
+ "en-tattoo": (_v("#14101F", "#221B33", "#FFF8F0", "#F25C3B"), _v("#FFF4EE", "#FFFFFF", "#14101F", "#C2410C")),  # ink black-violet + vermilion (27 Dec reel: tattoo/PMU inks not cosmetics, REACH)
  "cs": (_v("#12203F", "#1C2E57", "#F5F7FB", "#FF5C5C"), _v("#F6F7FB", "#FFFFFF", "#12203F", "#D7141A")),  # ink navy + Czech red
 }
 
