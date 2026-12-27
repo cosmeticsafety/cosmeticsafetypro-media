@@ -1031,4 +1031,23 @@ TOPICS = {
      ("or visit our website.", SITE)]),
   ]},
 
+"en-perfumemistakes": {
+  "base": "en", "out": "../2026-12-28-3-perfume-compliance-mistakes-voiced",
+  "name": "English", "flag": "EN", "tts": ("piper", "en_GB-jenny_dioco-medium", 0.8),
+  "scenes": [
+   ("Perfume brands \u00b7 UK &amp; EU", "Selling perfume? Avoid these 3 <em>mistakes</em>", True, [
+     ("Selling perfume in the UK or E U? Here are three mistakes perfume brands make.", None)]),
+   ("Mistake 1", "New oil, old <em>paperwork</em>", False, [
+     ("One: your supplier changed the fragrance oil, and you kept selling with the old safety report.", "Supplier changed the oil? New formula"),
+     ("A new oil needs its own IFRA certificate and allergen data for your safety assessor.", "New IFRA certificate + allergen data"),
+     ("Update the safety report, and update your notification without delay.", "Update CPSR + CPNP/SCPN \u00b7 Art 13(7)")]),
+   ("Mistakes 2 &amp; 3", "Claims and <em>decants</em>", False, [
+     ("Two: mood claims. Calms anxiety is a medicinal claim, and every claim needs evidence.", "\u201cCalms anxiety\u201d = medicinal claim \u00b7 claims need evidence"),
+     ("Three: selling decants in your own vials. Repacking and relabelling can make you the Responsible Person.", "Own vials &amp; label? You may be the RP \u00b7 Art 4(6)"),
+     ("Then you need your own label, safety report and notification.", "Own label, CPSR &amp; notification")]),
+   ("Perfume brands", "Get a free <em>check</em>", True, [
+     ("Not sure your perfume is covered? Message us on WhatsApp,", WA),
+     ("or visit our website.", SITE)]),
+  ]},
+
 }

@@ -116,6 +116,7 @@ THEMES = {
  "2026-12-25": ("#FBF7F0", "#FFFFFF", "#1F1A17", "#B4232F"),  # warm ivory + cranberry red (post: season's greetings + free check in January)
  "2026-12-26": ("#EAF4EF", "#FFFFFF", "#14211C", "#0F766E"),  # pale mint + deep teal (post: deodorant vs antiperspirant, both cosmetics)
  "2026-12-27": ("#FFF1EE", "#FFFFFF", "#1A1A2E", "#1E3A5F"),  # pale coral + deep navy (post: nail products are cosmetics)
+ "2026-12-28": ("#FFF8E7", "#FFFFFF", "#1A1D2E", "#1D4ED8"),  # pale apricot cream + cobalt (post: hand sanitiser is a biocide)
 }
 
 # Reels get their OWN palette per day, different from that day's post (rule from 21 Oct 2026)

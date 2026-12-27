@@ -8,12 +8,12 @@ OUT = os.path.join(os.path.dirname(__file__), "..", "posts")
 os.makedirs(OUT, exist_ok=True)
 
 POSTS = [
- ("2026-12-27-nail-products-are-cosmetics", "Nails \u00b7 UK &amp; EU", "Nail polish &amp; gels? They\u2019re <em>cosmetics</em>",
-  ["Polish, removers, cuticle oils, hardeners, gels: all cosmetics",
-   "Same duties as skincare: CPSR, RP, CPNP/SCPN before sale",
-   "EU: nail products with HEMA or di-HEMA TMHDC = &ldquo;For professional use only&rdquo;",
-   "&hellip;and the pack must say &ldquo;Can cause an allergic reaction&rdquo;",
-   "Full label: ingredients, batch, PAO, precautions, RP address"]),
+ ("2026-12-28-hand-sanitiser-is-a-biocide", "Hand sanitiser \u00b7 UK &amp; EU", "Hand sanitiser? Often a <em>biocide</em>, not a cosmetic",
+  ["&ldquo;Kills germs&rdquo;, &ldquo;antibacterial&rdquo; + an active substance = biocide",
+   "Biocides follow the Biocidal Products Regulation, not cosmetics law",
+   "&ldquo;Cleans hands&rdquo; only, no disinfecting claim = can be a cosmetic",
+   "Biocide: your active substance supplier must be on the Article 95 List",
+   "Not on the list? It can&rsquo;t be sold in Great Britain (HSE)"]),
 ]
 
 
