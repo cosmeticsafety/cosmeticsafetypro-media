@@ -1050,4 +1050,23 @@ TOPICS = {
      ("or visit our website.", SITE)]),
   ]},
 
+"en-glyoxylic": {
+  "base": "en", "out": "../2026-12-29-glyoxylic-acid-hair-straighteners-sccs-voiced",
+  "name": "English", "flag": "\u26a1", "tts": ("piper", "en_GB-jenny_dioco-medium", 0.82),
+  "scenes": [
+   ("\u26a1 Regulatory update \u00b7 EU", "Selling hair <em>straighteners</em>? EU experts just said: not safe", True, [
+     ("Selling keratin or acid hair straighteners in the E U? E U safety experts just said one key ingredient is not safe.", None)]),
+   ("SCCS \u00b7 16 Dec 2026", "Glyoxylic acid: <em>not safe</em> in straighteners", False, [
+     ("On the sixteenth of December, the S C C S published a preliminary opinion on glyoxylic acid.", "SCCS/1691/26 \u00b7 preliminary opinion"),
+     ("Its conclusion: use in hair straightening products is not safe.", "\u201cNot safe\u201d in hair-straightening products"),
+     ("The concern is acute kidney injury. More data are needed to rule out the link.", "Concern: acute kidney injury")]),
+   ("What it means", "Not law <em>yet</em>, but act now", False, [
+     ("This is a preliminary opinion, not a ban yet. Comments are open until the twenty second of February twenty twenty seven.", "Comments until 22 Feb 2027 \u00b7 not a ban yet"),
+     ("S C C S opinions usually lead to changes in the cosmetics annexes.", "Opinions feed EU annex changes"),
+     ("Check your formulas, ask your safety assessor, and plan a reformulation.", "Check formulas \u00b7 talk to your assessor")]),
+   ("Hair brands", "Get a free <em>formula check</em>", True, [
+     ("Sell hair straighteners? Message us on WhatsApp,", WA),
+     ("or visit our website.", SITE)]),
+  ]},
+
 }

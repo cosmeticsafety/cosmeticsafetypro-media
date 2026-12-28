@@ -8,12 +8,13 @@ OUT = os.path.join(os.path.dirname(__file__), "..", "posts")
 os.makedirs(OUT, exist_ok=True)
 
 POSTS = [
- ("2026-12-28-hand-sanitiser-is-a-biocide", "Hand sanitiser \u00b7 UK &amp; EU", "Hand sanitiser? Often a <em>biocide</em>, not a cosmetic",
-  ["&ldquo;Kills germs&rdquo;, &ldquo;antibacterial&rdquo; + an active substance = biocide",
-   "Biocides follow the Biocidal Products Regulation, not cosmetics law",
-   "&ldquo;Cleans hands&rdquo; only, no disinfecting claim = can be a cosmetic",
-   "Biocide: your active substance supplier must be on the Article 95 List",
-   "Not on the list? It can&rsquo;t be sold in Great Britain (HSE)"]),
+ ("2026-12-29-2027-cosmetic-deadlines-calendar", "Save this \u00b7 UK &amp; EU 2027", "Your 2027 cosmetic <em>deadlines</em> calendar",
+  ["<b>1 Jan</b> EU: TPP ban + new aluminium limits (Reg 2026/909)",
+   "<b>14 Jan</b> UK: last day to sell old 4-MBC stock",
+   "<b>14 Feb</b> UK: last day for old TPO/CMR + hexyl salicylate stock",
+   "<b>23 Mar</b> UK: new bans incl. nano silver (SI 2026/109)",
+   "<b>1 May</b> EU: over-limit retinol stock off the shelves",
+   "<b>17 Oct</b> EU: microplastics banned in rinse-off products"]),
 ]
 
 
