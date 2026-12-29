@@ -81,6 +81,7 @@ PALETTES = {
  "en-tattoo": (_v("#14101F", "#221B33", "#FFF8F0", "#F25C3B"), _v("#FFF4EE", "#FFFFFF", "#14101F", "#C2410C")),  # ink black-violet + vermilion (27 Dec reel: tattoo/PMU inks not cosmetics, REACH)
  "en-perfumemistakes": (_v("#2E1065", "#3B1A7A", "#FAF5FF", "#FBBF24"), _v("#FFFBEB", "#FFFFFF", "#2E1065", "#B45309")),  # aubergine + amber (28 Dec reel: 3 common perfume compliance mistakes)
  "en-glyoxylic": (_v("#1C1410", "#2A1E17", "#FFF7ED", "#38BDF8"), _v("#F0F9FF", "#FFFFFF", "#1C1410", "#0369A1")),  # dark chocolate + sky blue (29 Dec \u26a1 reel: SCCS glyoxylic acid hair straighteners not safe)
+ "en-resolution": (_v("#13293D", "#1D3A55", "#F8FAFC", "#F9A8D4"), _v("#FDF2F8", "#FFFFFF", "#13293D", "#BE185D")),  # harbour blue + blossom pink (30 Dec reel: 2027 compliance resolution, 3 things)
  "cs": (_v("#12203F", "#1C2E57", "#F5F7FB", "#FF5C5C"), _v("#F6F7FB", "#FFFFFF", "#12203F", "#D7141A")),  # ink navy + Czech red
 }
 

@@ -8,13 +8,12 @@ OUT = os.path.join(os.path.dirname(__file__), "..", "posts")
 os.makedirs(OUT, exist_ok=True)
 
 POSTS = [
- ("2026-12-29-2027-cosmetic-deadlines-calendar", "Save this \u00b7 UK &amp; EU 2027", "Your 2027 cosmetic <em>deadlines</em> calendar",
-  ["<b>1 Jan</b> EU: TPP ban + new aluminium limits (Reg 2026/909)",
-   "<b>14 Jan</b> UK: last day to sell old 4-MBC stock",
-   "<b>14 Feb</b> UK: last day for old TPO/CMR + hexyl salicylate stock",
-   "<b>23 Mar</b> UK: new bans incl. nano silver (SI 2026/109)",
-   "<b>1 May</b> EU: over-limit retinol stock off the shelves",
-   "<b>17 Oct</b> EU: microplastics banned in rinse-off products"]),
+ ("2026-12-30-2026-recap-5-rule-changes", "2026 recap \u00b7 UK &amp; EU", "2026 recap: 5 rule changes brands <em>missed</em>",
+  ["<b>1 May</b> EU: hexyl salicylate limits apply (Reg 2026/78)",
+   "<b>15 Jul / 15 Aug</b> UK: 4-MBC and TPO banned in new products",
+   "<b>31 Jul</b> EU: 80+ fragrance allergens on new product labels",
+   "<b>27 Sep</b> EU: vague green claims like &ldquo;eco-friendly&rdquo; banned without proof",
+   "<b>10 Oct</b> EU: PFHxA (a &ldquo;forever chemical&rdquo;) limits apply to cosmetics"]),
 ]
 
 

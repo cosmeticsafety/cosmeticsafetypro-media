@@ -1069,4 +1069,22 @@ TOPICS = {
      ("or visit our website.", SITE)]),
   ]},
 
+"en-resolution": {
+  "base": "en", "out": "../2026-12-30-2027-compliance-resolution-3-things-voiced",
+  "name": "English", "flag": "EN", "tts": ("piper", "en_GB-jenny_dioco-medium", 0.85),
+  "scenes": [
+   ("New year \u00b7 UK & EU", "Selling cosmetics in 2027? Make <em>3 resolutions</em>", True, [
+     ("Selling cosmetics or perfume in twenty twenty seven? Make these three compliance resolutions now.", None)]),
+   ("Resolution 1", "Match your <em>safety report</em> to today\u2019s product", False, [
+     ("One. Changed a supplier, a fragrance oil or the packaging this year? Your safety report must match the product you sell today.", "Safety report = current formula + packaging"),
+     ("And update your C P N P or S C P N notification without delay.", "Update CPNP / SCPN without delay")]),
+   ("Resolutions 2 & 3", "Fresh <em>supplier papers</em> + a label check", False, [
+     ("Two. Ask suppliers for current IFRA certificates, allergen data and safety data sheets.", "Current IFRA certificates + allergen data"),
+     ("Three. Re check every label and every claim, including your social media captions.", "Labels + captions count as claims"),
+     ("And keep your product information file ready for the authorities.", "PIF ready for inspection, kept 10 years")]),
+   ("Start 2027 right", "Get a free <em>compliance check</em>", True, [
+     ("Want a second pair of eyes? Message us on WhatsApp,", WA),
+     ("or visit our website.", SITE)]),
+  ]},
+
 }
