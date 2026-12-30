@@ -8,12 +8,12 @@ OUT = os.path.join(os.path.dirname(__file__), "..", "posts")
 os.makedirs(OUT, exist_ok=True)
 
 POSTS = [
- ("2026-12-30-2026-recap-5-rule-changes", "2026 recap \u00b7 UK &amp; EU", "2026 recap: 5 rule changes brands <em>missed</em>",
-  ["<b>1 May</b> EU: hexyl salicylate limits apply (Reg 2026/78)",
-   "<b>15 Jul / 15 Aug</b> UK: 4-MBC and TPO banned in new products",
-   "<b>31 Jul</b> EU: 80+ fragrance allergens on new product labels",
-   "<b>27 Sep</b> EU: vague green claims like &ldquo;eco-friendly&rdquo; banned without proof",
-   "<b>10 Oct</b> EU: PFHxA (a &ldquo;forever chemical&rdquo;) limits apply to cosmetics"]),
+ ("2026-12-31-happy-new-year-book-2027-check", "Happy New Year 2027 \u00b7 UK &amp; EU", "Launching in 2027? Book your <em>free check</em> now",
+  ["<b>Label check</b>: send a photo, we check it against UK &amp; EU rules",
+   "<b>PIF / safety report gap check</b>: what's missing before you sell",
+   "<b>New launch?</b> CPSR + Responsible Person + CPNP / SCPN",
+   "<b>Perfume brands</b>: IFRA certificate + allergen review",
+   "<b>UK, EU or both</b>: tell us where you sell"]),
 ]
 
 

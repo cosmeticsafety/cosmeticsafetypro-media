@@ -1087,4 +1087,23 @@ TOPICS = {
      ("or visit our website.", SITE)]),
   ]},
 
+"en-sagcs": {
+  "base": "en", "out": "../2026-12-31-uk-sagcs-benzyl-salicylate-allergens-voiced",
+  "name": "English", "flag": "\u26a1", "tts": ("piper", "en_GB-jenny_dioco-medium", 0.85),
+  "scenes": [
+   ("\u26a1 Regulatory update \u00b7 UK", "Selling perfume in the <em>UK</em>? 2 new expert opinions", True, [
+     ("Selling perfume or fragranced cosmetics in Great Britain? U K safety experts just published two opinions you need to know.", None)]),
+   ("SAG-CS \u00b7 Dec 2026", "Benzyl salicylate: safe <em>limits</em> set", False, [
+     ("First, the U K Scientific Advisory Group on Chemical Safety published its final opinion on benzyl salicylate.", "SAG-CS final Opinion 29"),
+     ("It is considered safe up to four percent in hydroalcoholic fragrances,", "Fragrances: up to 4%"),
+     ("zero point seven percent in leave on body products, and zero point two percent in face make up.", "Leave-on body 0.7% \u00b7 face make-up 0.2%")]),
+   ("Fragrance allergens \u00b7 GB", "56 more allergens on <em>UK</em> labels?", False, [
+     ("Second, the experts recommend the same allergen labelling as the E U: fifty six more fragrance allergens.", "Recommended: the EU\u2019s 56 extra allergens"),
+     ("Today, Great Britain still uses the list of twenty six.", "GB law today: 26 allergens"),
+     ("These are expert opinions, not law yet. Check your fragrance oils and labels now.", "Advice, not law yet \u00b7 check oils + labels")]),
+   ("Perfume brands", "Get a free <em>label check</em>", True, [
+     ("Selling perfume in the U K? Message us on WhatsApp,", WA),
+     ("or visit our website.", SITE)]),
+  ]},
+
 }

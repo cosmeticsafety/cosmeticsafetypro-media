@@ -119,6 +119,7 @@ THEMES = {
  "2026-12-28": ("#FFF8E7", "#FFFFFF", "#1A1D2E", "#1D4ED8"),  # pale apricot cream + cobalt (post: hand sanitiser is a biocide)
 "2026-12-29": ("#FAF5EC", "#FFFFFF", "#1F1A17", "#7F1D1D"),  # warm champagne + oxblood (post: 2027 deadlines calendar)
  "2026-12-30": ("#F0F4EC", "#FFFFFF", "#1A2117", "#C2410C"),  # sage paper + burnt orange (post: 2026 recap, 5 rule changes)
+ "2026-12-31": ("#F5F3FF", "#FFFFFF", "#1E1B4B", "#4338CA"),  # pearl lilac + indigo (post: Happy New Year + book your 2027 check)
 }
 
 # Reels get their OWN palette per day, different from that day's post (rule from 21 Oct 2026)
