@@ -83,6 +83,7 @@ PALETTES = {
  "en-glyoxylic": (_v("#1C1410", "#2A1E17", "#FFF7ED", "#38BDF8"), _v("#F0F9FF", "#FFFFFF", "#1C1410", "#0369A1")),  # dark chocolate + sky blue (29 Dec \u26a1 reel: SCCS glyoxylic acid hair straighteners not safe)
  "en-resolution": (_v("#13293D", "#1D3A55", "#F8FAFC", "#F9A8D4"), _v("#FDF2F8", "#FFFFFF", "#13293D", "#BE185D")),  # harbour blue + blossom pink (30 Dec reel: 2027 compliance resolution, 3 things)
  "en-sagcs": (_v("#3A0B1F", "#521230", "#FFF1F5", "#86EFAC"), _v("#F0FDF4", "#FFFFFF", "#3A0B1F", "#15803D")),  # wine + mint (31 Dec \u26a1 reel: UK SAG-CS benzyl salicylate limits + 56 allergens recommendation)
+ "en-omnibus6": (_v("#082F6B", "#0E3D86", "#F8FAFC", "#FFD43B"), _v("#FFFBEB", "#FFFFFF", "#082F6B", "#B45309")),  # EU navy + star yellow (1 Jan 2027 \u26a1 reel: Omnibus VI Reg 2026/2655 published)
  "cs": (_v("#12203F", "#1C2E57", "#F5F7FB", "#FF5C5C"), _v("#F6F7FB", "#FFFFFF", "#12203F", "#D7141A")),  # ink navy + Czech red
 }
 

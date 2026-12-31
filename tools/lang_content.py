@@ -1106,4 +1106,23 @@ TOPICS = {
      ("or visit our website.", SITE)]),
   ]},
 
+"en-omnibus6": {
+  "base": "en", "out": "../2027-01-01-omnibus-vi-now-law-cmr-grace-periods-voiced",
+  "name": "English", "flag": "\u26a1", "tts": ("piper", "en_GB-jenny_dioco-medium", 0.74),
+  "scenes": [
+   ("\u26a1 Regulatory update \u00b7 EU", "Selling in the <em>EU</em>? Omnibus VI is now law", True, [
+     ("Selling cosmetics in the E U? Omnibus six is now law. Regulation twenty twenty six, twenty six fifty five, was published on the twenty ninth of December.", None)]),
+   ("Reg (EU) 2026/2655", "CMR ban stays, new <em>grace periods</em>", False, [
+     ("The ban on C M R substances stays. What changes is how long you get to sell old stock.", "CMR ban kept \u00b7 in force 20 days after publication"),
+     ("No exemption requested: six months to stop placing on the market, twelve months to withdraw.", "No exemption: 6 months / 12 months"),
+     ("Exemption refused for safety: three and nine months. Refused because a safe alternative exists: two and three years.", "Unsafe: 3 / 9 months \u00b7 alternative: 24 / 36 months")]),
+   ("Also changing", "Nano + <em>online</em> shops", False, [
+     ("Nanomaterial notification must be made before the product is placed on the market.", "Nano notification before placing"),
+     ("And online sales must show key label information, such as the ingredient list and precautions, clearly.", "Online: ingredients + precautions shown clearly"),
+     ("This is E U law, not Great Britain. Check your formulas against the C M R lists now.", "EU only, not GB \u00b7 check formulas now")]),
+   ("EU brands", "Get a free <em>CMR check</em>", True, [
+     ("Not sure if your formula is affected? Message us on WhatsApp,", WA),
+     ("or visit our website.", SITE)]),
+  ]},
+
 }

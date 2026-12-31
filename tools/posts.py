@@ -8,12 +8,12 @@ OUT = os.path.join(os.path.dirname(__file__), "..", "posts")
 os.makedirs(OUT, exist_ok=True)
 
 POSTS = [
- ("2026-12-31-happy-new-year-book-2027-check", "Happy New Year 2027 \u00b7 UK &amp; EU", "Launching in 2027? Book your <em>free check</em> now",
-  ["<b>Label check</b>: send a photo, we check it against UK &amp; EU rules",
-   "<b>PIF / safety report gap check</b>: what's missing before you sell",
-   "<b>New launch?</b> CPSR + Responsible Person + CPNP / SCPN",
-   "<b>Perfume brands</b>: IFRA certificate + allergen review",
-   "<b>UK, EU or both</b>: tell us where you sell"]),
+ ("2027-01-01-sds-is-not-a-safety-report", "SDS vs CPSR \u00b7 UK &amp; EU", "Have an SDS? It's <em>not</em> your safety report",
+  ["<b>SDS</b> = chemical supply sheet for hazardous substances &amp; mixtures",
+   "<b>Finished cosmetics</b> for consumers don't need a REACH SDS",
+   "<b>Your legal document</b>: the CPSR, by a qualified safety assessor",
+   "<b>Ask suppliers</b> for SDS of raw materials &amp; fragrance oils: the assessor uses them",
+   "<b>Couriers</b> may still ask for an SDS to ship perfume"]),
 ]
 
 
