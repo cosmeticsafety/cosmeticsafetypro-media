@@ -1125,4 +1125,23 @@ TOPICS = {
      ("or visit our website.", SITE)]),
   ]},
 
+"en-ifracat": {
+  "base": "en", "out": "../2027-01-02-same-perfume-oil-different-ifra-limits-voiced",
+  "name": "English", "flag": "EN", "tts": ("piper", "en_GB-jenny_dioco-medium", 0.85),
+  "scenes": [
+   ("Perfume &amp; fragrance \u00b7 UK &amp; EU", "Same fragrance oil in a <em>lotion</em>? Different limit", True, [
+     ("Using your perfume oil in a body lotion, a soap or a candle? The safe limit is not the same.", None)]),
+   ("IFRA product categories", "Every product has its own <em>category</em>", False, [
+     ("IFRA sorts products into categories. Category four is fine fragrance.", "Cat. 4: fine fragrance"),
+     ("Category five A is body lotion. Category nine is rinse-off, like soap and shower gel.", "Cat. 5A: body lotion \u00b7 Cat. 9: soap, shower gel"),
+     ("And category twelve is products not meant for skin contact, like candles.", "Cat. 12: candles, air fresheners")]),
+   ("One supplier example", "Same oil, very <em>different</em> maximum", False, [
+     ("In one supplier's example, the same oil was allowed at one hundred percent in a candle,", "Candle: 100%"),
+     ("about fourteen percent in soap, but under two percent in body lotion.", "Soap: 14.01% \u00b7 body lotion: 1.83%"),
+     ("So check the I F R A certificate for every product type, and make sure your safety report uses the real percentage.", "Check the certificate per product type")]),
+   ("Perfume brands", "Get a free <em>IFRA check</em>", True, [
+     ("Adding new products to your fragrance range? Message us on WhatsApp,", WA),
+     ("or visit our website.", SITE)]),
+  ]},
+
 }

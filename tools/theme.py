@@ -121,6 +121,7 @@ THEMES = {
  "2026-12-30": ("#F0F4EC", "#FFFFFF", "#1A2117", "#C2410C"),  # sage paper + burnt orange (post: 2026 recap, 5 rule changes)
  "2026-12-31": ("#F5F3FF", "#FFFFFF", "#1E1B4B", "#4338CA"),  # pearl lilac + indigo (post: Happy New Year + book your 2027 check)
  "2027-01-01": ("#EEF6F6", "#FFFFFF", "#1F1A2E", "#6B21A8"),  # pale aqua-grey + deep purple (post: SDS is not a safety report)
+ "2027-01-02": ("#F3F9E8", "#FFFFFF", "#102A33", "#0E7490"),  # pale honeydew + deep cyan (post: nano ingredients labelled "(nano)")
 }
 
 # Reels get their OWN palette per day, different from that day's post (rule from 21 Oct 2026)

@@ -84,6 +84,7 @@ PALETTES = {
  "en-resolution": (_v("#13293D", "#1D3A55", "#F8FAFC", "#F9A8D4"), _v("#FDF2F8", "#FFFFFF", "#13293D", "#BE185D")),  # harbour blue + blossom pink (30 Dec reel: 2027 compliance resolution, 3 things)
  "en-sagcs": (_v("#3A0B1F", "#521230", "#FFF1F5", "#86EFAC"), _v("#F0FDF4", "#FFFFFF", "#3A0B1F", "#15803D")),  # wine + mint (31 Dec \u26a1 reel: UK SAG-CS benzyl salicylate limits + 56 allergens recommendation)
  "en-omnibus6": (_v("#082F6B", "#0E3D86", "#F8FAFC", "#FFD43B"), _v("#FFFBEB", "#FFFFFF", "#082F6B", "#B45309")),  # EU navy + star yellow (1 Jan 2027 \u26a1 reel: Omnibus VI Reg 2026/2655 published)
+ "en-ifracat": (_v("#10231C", "#173328", "#F7FAF8", "#F5A88E"), _v("#FFF4EF", "#FFFFFF", "#10231C", "#C2410C")),  # dark eucalyptus + rose gold (2 Jan 2027 reel: same perfume oil, different IFRA category limits)
  "cs": (_v("#12203F", "#1C2E57", "#F5F7FB", "#FF5C5C"), _v("#F6F7FB", "#FFFFFF", "#12203F", "#D7141A")),  # ink navy + Czech red
 }
 

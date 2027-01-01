@@ -8,12 +8,12 @@ OUT = os.path.join(os.path.dirname(__file__), "..", "posts")
 os.makedirs(OUT, exist_ok=True)
 
 POSTS = [
- ("2027-01-01-sds-is-not-a-safety-report", "SDS vs CPSR \u00b7 UK &amp; EU", "Have an SDS? It's <em>not</em> your safety report",
-  ["<b>SDS</b> = chemical supply sheet for hazardous substances &amp; mixtures",
-   "<b>Finished cosmetics</b> for consumers don't need a REACH SDS",
-   "<b>Your legal document</b>: the CPSR, by a qualified safety assessor",
-   "<b>Ask suppliers</b> for SDS of raw materials &amp; fragrance oils: the assessor uses them",
-   "<b>Couriers</b> may still ask for an SDS to ship perfume"]),
+ ("2027-01-02-nano-ingredients-label", "Nano ingredients \u00b7 UK &amp; EU", "Using <em>nano</em> ingredients? Your label must say so",
+  ["<b>Nano</b> = insoluble or biopersistent, made on purpose, <span style=\"white-space:nowrap\">1\u2013100 nm</span>",
+   "<b>On the label</b>: the word <b>(nano)</b> after the ingredient name in the INCI list",
+   "<b>Typical examples</b>: nano titanium dioxide, zinc oxide, carbon black",
+   "<b>Other nano</b> ingredients: notify before sale (GB: <span style=\"white-space:nowrap\">6 months</span> ahead)",
+   "<b>Ask suppliers</b>: is this raw material a nanomaterial?"]),
 ]
 
 
